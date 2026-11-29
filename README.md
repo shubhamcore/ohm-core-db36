@@ -1,5 +1,9 @@
 # OHM·CORE DB-36
 
+[![Verification](https://github.com/shubhamcore/ohm-core-db36/actions/workflows/verify.yml/badge.svg)](https://github.com/shubhamcore/ohm-core-db36/actions/workflows/verify.yml)
+
+**Team start:** [Handoff](docs/TEAM_HANDOFF.md) · [Exact physical completion steps](docs/PHYSICAL_FINISH_PLAN.md) · [Printable guide](deliverables/physical_kit/PHYSICAL_BUILD_AND_VERIFICATION.pdf) · [Cut list and card templates](deliverables/physical_kit/)
+
 A three-phase residential distribution-board concept with a 36-circuit software demonstrator and a physical-model fabrication kit. Prepared for the SustLabs Smart DB Design Challenge, Techfest IIT Bombay 2026–27.
 
 ![Closed enclosure concept](deliverables/renders/01_room_closed_foyer.png)
@@ -35,6 +39,8 @@ Open http://127.0.0.1:5173. For a built preview, run `npm run build` followed by
 
 The original form, visual direction, five application views and 17-slide structure are preserved. Concept renders communicate appearance; fitted measurements must establish physical compatibility.
 
+The existing CAD tab now includes a physical-model cut-list calculator, a depth-sensitivity check and an actual-measurement worksheet. Planning values do not count as observed physical results. A separate Python verifier checks the completed record and required evidence-file presence for human team review. [Protection and failure boundaries](docs/PROTECTION_AND_FAILURE_REVIEW.md) are documented explicitly.
+
 ## Demonstration behavior
 
 - Inspect the digital model using camera, door-swing and exploded-layer controls.
@@ -56,7 +62,7 @@ npm run test:e2e
 npm audit
 ```
 
-Browser tests use installed Microsoft Edge locally; CI installs Playwright Chromium. If Edge is unavailable, install Chromium with `npx playwright install chromium` and set `CI=1` for the test command. From the repository root, `python scripts/verify_bundle.py` checks STL topology, open bores, slide count and asset copies using Python's standard library.
+Browser tests use installed Microsoft Edge locally; CI installs Playwright Chromium. If Edge is unavailable, install Chromium with `npx playwright install chromium` and set `CI=1` for the test command. From the repository root, `python scripts/verify_bundle.py` checks STL topology, open bores, slide count and asset copies using Python's standard library. The physical-evidence verifier requires Python 3.11+.
 
 The plywood, acrylic and printed carriers represent a **non-energized exhibition model**. Print one interface and measure the 100 mm scale bars before fabricating full parts. Fit rails and dead-front to the actual selected MCBs. No completed physical-model photograph or door-closure measurement is supplied.
 

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { PhysicalVerificationPanel } from './PhysicalVerificationPanel';
 import { BOM_ITEMS } from '../data/dbSpec';
 import { Download, FileCheck2, ShieldCheck, ThermometerSun, ZoomIn } from 'lucide-react';
 
@@ -43,6 +44,7 @@ export const BlueprintsSafetyView: React.FC = () => {
 
   return (
     <div className="space-y-5">
+      <PhysicalVerificationPanel />
       {/* CAD Sheet Selector & High-Res Viewer */}
       <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-4">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">

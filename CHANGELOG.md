@@ -1,5 +1,14 @@
 # Changes to the supplied bundle
 
+## Physical completion revision — 29 November 2026
+
+- Made the requested repository public and confirmed access without authentication.
+- Added an exact 12 mm plywood construction/cut schedule with stock-thickness adjustment, five ruler-friendly SVG templates and a cardboard route requiring no printer or laser cutter.
+- Added the existing CAD-tab planning/actual-measurement worksheet, conservative gap checks, uncertainty and swing gates, and clearly scoped JSON export.
+- Added a five-page printable physical completion guide, specified evidence naming and a standard-library verifier that rejects incomplete/rework records. A human still inspects the actual model and images.
+- Added protection/source architecture and failure-case review; quantified the populated-PCB depth clash rather than asserting that it fits.
+- Added calculation, physical-record and browser coverage, team handoff instructions and a revised 91/100 digital-only review. No physical pass or 95+ jury result is invented.
+
 ## Review revision — 29 November 2026
 
 Preserved the enclosure concept, architectural renders, finish palette, application structure and 17-slide presentation.

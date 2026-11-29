@@ -95,6 +95,20 @@ def main():
             assert claim not in text, f'Withdrawn claim in final deck: {claim}'
     for name in ['ENGINEERING_REVIEW', 'JURY_REVIEW', 'DEMO_GUIDE', 'REQUIREMENTS']:
         assert (ROOT/f'docs/{name}.md').is_file()
+    kit=ROOT/'deliverables/physical_kit'
+    for name in ['PHYSICAL_BUILD_AND_VERIFICATION.pdf','README.md','carpenter_cutlist_12mm.csv','physical-model-worksheet.template.json']:
+        assert (kit/name).is_file(), name
+    assert (kit/'PHYSICAL_BUILD_AND_VERIFICATION.pdf').read_bytes().startswith(b'%PDF-')
+    blank=json.loads((kit/'physical-model-worksheet.template.json').read_text())
+    assert all(v == '' for v in blank['measurements'].values()) and not any(blank['checks'].values())
+    for p in kit.glob('*.svg'):
+        svg=ET.parse(p).getroot();_,_,w,h=map(float,svg.get('viewBox').split())
+        assert abs(float(svg.get('width').removesuffix('mm'))-w)<1e-6
+        assert abs(float(svg.get('height').removesuffix('mm'))-h)<1e-6
+    import csv
+    with (kit/'carpenter_cutlist_12mm.csv').open(encoding='utf-8',newline='') as f: cut={r['part']:r for r in csv.DictReader(f)}
+    assert float(cut['Sides']['face_b_mm'])+2*float(cut['Rear']['thickness_mm'])+2.5+1 == 145
+    assert float(cut['Top/bottom']['face_a_mm'])+2*float(cut['Sides']['thickness_mm']) == 480
     print(json.dumps(dict(meshes=result, mirrored_files=copied, slides=17, status='PASS'), indent=2))
 
 if __name__ == '__main__': main()

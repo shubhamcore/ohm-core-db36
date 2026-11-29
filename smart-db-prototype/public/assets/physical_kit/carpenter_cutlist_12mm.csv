@@ -1,0 +1,7 @@
+part,quantity,face_a_mm,face_b_mm,thickness_mm,note
+Rear,1,480,860,12,full outside outline
+Door,1,480,860,12,overlay; hinge projection measured separately
+Sides,2,860,117.5,12,between rear and cover
+Top/bottom,2,456,117.5,12,between side walls
+Dead-front model,1,472,850,2.5,overlay; removable; apertures after fit
+Cover support cleats,6,20,20,12,offcuts; locate under actual fixing holes

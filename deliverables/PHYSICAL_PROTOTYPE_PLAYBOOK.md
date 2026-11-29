@@ -1,5 +1,7 @@
 # Physical prototype playbook
 
+**Current exact completion route:** use `docs/PHYSICAL_FINISH_PLAN.md` and `deliverables/physical_kit/PHYSICAL_BUILD_AND_VERIFICATION.pdf`. They provide the 12 mm-stock joint/cut schedule, cardboard alternative, placement coordinates, measurement procedure and evidence verifier. The general steps below remain useful; the new physical kit supplies the construction detail. No 3D printer or laser cutter is needed.
+
 Build a **non-energized full-size form model** of the proposed OHM·CORE board. The supplied brief permits wood, cardboard, foam and printed parts and requires an actual physical DB model at the final. The inverter/battery may remain digital. No completed physical build is represented by this package.
 
 ## Prepare before full fabrication

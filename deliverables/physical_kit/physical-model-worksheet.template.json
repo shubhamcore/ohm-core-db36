@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "recordType": "team-reported physical form-model worksheet",
+  "createdAt": "",
+  "measurements": {
+    "width": "",
+    "height": "",
+    "depth": "",
+    "doorInside": "",
+    "highestProjection": "",
+    "doorUncertainty": "",
+    "projectionUncertainty": "",
+    "swing": ""
+  },
+  "checks": {
+    "unpowered": false,
+    "inventory": false,
+    "pcb": false,
+    "routing": false,
+    "cycles": false,
+    "access": false,
+    "stability": false,
+    "display": false,
+    "stack": false,
+    "photos": false
+  },
+  "electricalCertification": false
+}

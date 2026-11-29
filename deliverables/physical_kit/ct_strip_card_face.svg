@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254mm" height="66mm" viewBox="0 0 254 66">
+<title>224 x 26 mm CT strip face; mounting tabs make 236 mm overall</title>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="15" y="15" width="224" height="26" fill="none" stroke="#d22" stroke-width="0.3"/>
+<rect x="9" y="19" width="6" height="18" fill="none" stroke="#d22" stroke-width="0.3"/>
+<rect x="239" y="19" width="6" height="18" fill="none" stroke="#d22" stroke-width="0.3"/>
+<circle cx="28" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="28" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">01</text>
+<circle cx="46" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="46" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">02</text>
+<circle cx="64" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="64" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">03</text>
+<circle cx="82" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="82" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">04</text>
+<circle cx="100" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="100" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">05</text>
+<circle cx="118" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="118" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">06</text>
+<circle cx="136" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="136" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">07</text>
+<circle cx="154" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="154" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">08</text>
+<circle cx="172" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="172" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">09</text>
+<circle cx="190" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="190" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">10</text>
+<circle cx="208" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="208" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">11</text>
+<circle cx="226" cy="28" r="4.5" stroke="#172033" stroke-width="0.3" fill="none"/>
+<text x="226" y="49" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">12</text>
+<text x="127" y="8" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="middle">CT FACE: copy 3; rings are visual sensor positions, not CT cores</text>
+<text x="15" y="61" font-family="Arial,sans-serif" font-size="3" fill="#172033" text-anchor="start">224 mm body / 236 mm with tabs. Use a 24 mm-deep card support.</text>
+</svg>
