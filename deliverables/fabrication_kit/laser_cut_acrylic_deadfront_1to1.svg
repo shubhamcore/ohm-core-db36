@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="472mm" height="850mm" viewBox="0 0 472 850">
+  <title>OHM-CORE DB-36 1:1 Laser Cut Dead-Front Escutcheon (2.5mm Smoked Acrylic)</title>
+  <rect x="0" y="0" width="472" height="850" rx="3" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <circle cx="16" cy="20" r="3" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <circle cx="16" cy="425" r="3" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <circle cx="16" cy="830" r="3" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <circle cx="456" cy="20" r="3" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <circle cx="456" cy="425" r="3" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <circle cx="456" cy="830" r="3" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <rect x="28" y="42" width="55" height="46" rx="1" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <text x="55" y="36" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="5">MAIN 3P MCB 100A</text>
+  <text x="236" y="159" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="6">PHASE R (CH 01-12)</text>
+  <rect x="128" y="165" width="216" height="46" rx="1" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <rect x="128" y="257" width="216" height="34" rx="1" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <text x="137" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C01</text>
+  <text x="155" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C02</text>
+  <text x="173" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C03</text>
+  <text x="191" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C04</text>
+  <text x="209" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C05</text>
+  <text x="227" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C06</text>
+  <text x="245" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C07</text>
+  <text x="263" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C08</text>
+  <text x="281" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C09</text>
+  <text x="299" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C10</text>
+  <text x="317" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C11</text>
+  <text x="335" y="221" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C12</text>
+  <text x="236" y="374" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="6">PHASE Y (CH 13-24)</text>
+  <rect x="128" y="380" width="216" height="46" rx="1" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <rect x="128" y="472" width="216" height="34" rx="1" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <text x="137" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C13</text>
+  <text x="155" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C14</text>
+  <text x="173" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C15</text>
+  <text x="191" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C16</text>
+  <text x="209" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C17</text>
+  <text x="227" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C18</text>
+  <text x="245" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C19</text>
+  <text x="263" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C20</text>
+  <text x="281" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C21</text>
+  <text x="299" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C22</text>
+  <text x="317" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C23</text>
+  <text x="335" y="436" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C24</text>
+  <text x="236" y="589" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="6">PHASE B (CH 25-36)</text>
+  <rect x="128" y="595" width="216" height="46" rx="1" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <rect x="128" y="687" width="216" height="34" rx="1" fill="none" stroke="#FF0000" stroke-width="0.3"/>
+  <text x="137" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C25</text>
+  <text x="155" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C26</text>
+  <text x="173" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C27</text>
+  <text x="191" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C28</text>
+  <text x="209" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C29</text>
+  <text x="227" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C30</text>
+  <text x="245" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C31</text>
+  <text x="263" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C32</text>
+  <text x="281" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C33</text>
+  <text x="299" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C34</text>
+  <text x="317" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C35</text>
+  <text x="335" y="651" text-anchor="middle" fill="#0000FF" font-family="Arial" font-size="4.2">C36</text>
+<line x1="32" y1="800" x2="132" y2="800" stroke="#0000FF" stroke-width="0.3"/><text x="32" y="808" fill="#0000FF" font-family="Arial" font-size="5">100 mm scale check (engrave)</text></svg>

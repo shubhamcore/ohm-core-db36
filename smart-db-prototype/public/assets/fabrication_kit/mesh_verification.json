@@ -1,0 +1,41 @@
+[
+  {
+    "file": "12ch_ct_monoblock_housing.stl",
+    "triangles": 5116,
+    "extents_mm": [
+      236.0,
+      26.0,
+      24.0
+    ],
+    "volume_mm3": 62187.30926589394,
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_solids": 1
+  },
+  {
+    "file": "pcb_46080mm2_carrier_tray.stl",
+    "triangles": 2436,
+    "extents_mm": [
+      240.0,
+      192.0,
+      18.0
+    ],
+    "volume_mm3": 36488.42927457291,
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_solids": 1
+  },
+  {
+    "file": "flush_bezel_latch_handle.stl",
+    "triangles": 60,
+    "extents_mm": [
+      90.0,
+      32.0,
+      14.0
+    ],
+    "volume_mm3": 19728.0,
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_solids": 1
+  }
+]

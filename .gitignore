@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.test-build/
+test-results/
+playwright-report/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+review_artifacts/
+brief.txt
+brief_page-*.png
+*.tmp
+Thumbs.db
+.DS_Store

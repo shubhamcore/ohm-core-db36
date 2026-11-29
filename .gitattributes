@@ -1,0 +1,8 @@
+* text=auto
+*.stl binary
+*.png binary
+*.pptx binary
+*.md text eol=lf
+*.tsx text eol=lf
+*.ts text eol=lf
+*.py text eol=lf

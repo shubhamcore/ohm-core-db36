@@ -1,0 +1,162 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<ns0:defs>
+  <ns0:pattern id="minorGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <ns0:path d="M 24 0 L 0 0 0 24" fill="none" stroke="#182436" stroke-width="0.7" />
+  </ns0:pattern>
+  <ns0:pattern id="majorGrid" width="120" height="120" patternUnits="userSpaceOnUse">
+    <ns0:rect width="120" height="120" fill="url(#minorGrid)" />
+    <ns0:path d="M 120 0 L 0 0 0 120" fill="none" stroke="#21324A" stroke-width="1.2" />
+  </ns0:pattern>
+  <ns0:pattern id="wallHatch" width="12" height="12" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+    <ns0:line x1="0" y1="0" x2="0" y2="12" stroke="#334155" stroke-width="1.5" />
+  </ns0:pattern>
+  <ns0:marker id="arrowStart" markerWidth="10" markerHeight="10" refX="2" refY="5" orient="auto">
+    <ns0:path d="M 10 1 L 0 5 L 10 9 z" fill="#38BDF8" />
+  </ns0:marker>
+  <ns0:marker id="arrowEnd" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+    <ns0:path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8" />
+  </ns0:marker>
+</ns0:defs>
+<ns0:rect width="1920" height="1080" fill="#0B111A" />
+<ns0:rect x="24" y="24" width="1872" height="1032" fill="#0F1724" stroke="#38BDF8" stroke-width="2" />
+<ns0:rect x="24" y="24" width="1872" height="932" fill="url(#majorGrid)" />
+<ns0:rect x="24" y="956" width="1872" height="100" fill="#0B1320" stroke="#38BDF8" stroke-width="2" />
+<ns0:line x1="440" y1="956" x2="440" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:line x1="1270" y1="956" x2="1270" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:line x1="1620" y1="956" x2="1620" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:text x="44" y="992" fill="#10B981" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">SUSTLABS × TECHFEST IIT BOMBAY 2026-27</ns0:text>
+<ns0:text x="44" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold">OHM·CORE DB-36</ns0:text>
+<ns0:text x="44" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5">3-Phase 415V Smart Distribution Board (36-Ch)</ns0:text>
+<ns0:text x="462" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold">DRAWING TITLE</ns0:text>
+<ns0:text x="462" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold">INDUSTRIAL DESIGN: IN-ROOM INTEGRATION, PROPORTIONS &amp; DOOR SWING</ns0:text>
+<ns0:text x="462" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">480 × 860 × 145 mm Architectural Flush/Surface Enclosure | RAL 9002 Alabaster + Anodized Graphite Bezel</ns0:text>
+<ns0:text x="1290" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">UNITS / PROJECTION</ns0:text>
+<ns0:text x="1290" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold">MILLIMETERS (mm) | 1st ANGLE</ns0:text>
+<ns0:text x="1290" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">Scale: 1:15 (Room) / 1:5 (Detail) | Rev: 3.1 Concept review</ns0:text>
+<ns0:text x="1644" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">SHEET NO.</ns0:text>
+<ns0:text x="1644" y="1034" fill="#10B981" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold">01</ns0:text>
+<ns0:text x="1760" y="1032" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">OF 05</ns0:text>
+<ns0:text x="64" y="64" fill="#10B981" font-family="DejaVu Sans" font-size="15.5" font-weight="bold">VIEW A — FOYER WALL ELEVATION (REAL ROOM INTEGRATION)</ns0:text>
+<ns0:rect x="80" y="96" width="620" height="675" fill="#131D2D" stroke="#475569" stroke-width="2" />
+<ns0:rect x="510" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="524" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="538" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="552" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="566" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="580" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="594" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="608" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="622" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="636" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="650" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="664" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="678" y="98" width="7" height="651" fill="#4A3728" opacity="0.75" />
+<ns0:rect x="80" y="749" width="620" height="22" fill="#334155" />
+<ns0:line x1="60" y1="771" x2="720" y2="771" stroke="#E2E8F0" stroke-width="3" />
+<ns0:text x="104" y="764" fill="#94A3B8" font-family="DejaVu Sans" font-size="11">FINISHED FLOOR LEVEL (FFL ±0.00)</ns0:text>
+<ns0:line x1="80" y1="376.0" x2="700" y2="376.0" stroke="#F59E0B" stroke-width="1" stroke-dasharray="6,4" />
+<ns0:rect x="428" y="354.0" width="256" height="18" rx="3" fill="#0B111A" opacity="0.85" />
+<ns0:text x="434" y="367.0" fill="#F59E0B" font-family="DejaVu Sans" font-size="11" font-weight="bold">EYE-LEVEL DIAL DATUM (1580 mm AFF)</ns0:text>
+<ns0:rect x="270" y="266" width="120" height="215" rx="5" fill="#1E293B" stroke="#64748B" stroke-width="2" />
+<ns0:rect x="275" y="271" width="106" height="205" rx="3" fill="#E7E2D8" stroke="#0F172A" stroke-width="1" />
+<ns0:rect x="382" y="274" width="3" height="199" rx="1.5" fill="#10B981" />
+<ns0:circle cx="328.0" cy="376.0" r="11" fill="#0B111A" stroke="#334155" stroke-width="2" />
+<ns0:circle cx="328.0" cy="376.0" r="8" fill="none" stroke="#10B981" stroke-width="1.5" />
+<ns0:line x1="270" y1="266" x2="270" y2="232" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="390" y1="266" x2="390" y2="232" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="270" y1="242" x2="390" y2="242" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="282.0" y="231" width="96" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="330.0" y="246" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">480 mm</ns0:text>
+<ns0:line x1="270" y1="266" x2="212" y2="266" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="270" y1="481" x2="212" y2="481" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="222" y1="266" x2="222" y2="481" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="176" y="363.5" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="222" y="377.5" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">860 mm</ns0:text>
+<ns0:line x1="270" y1="481" x2="212" y2="481" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="270" y1="771" x2="212" y2="771" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="222" y1="481" x2="222" y2="771" stroke="#F59E0B" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="176" y="616.0" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="222" y="630.0" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">1160 AFF</ns0:text>
+<ns0:line x1="270" y1="266" x2="150" y2="266" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="270" y1="771" x2="150" y2="771" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="160" y1="266" x2="160" y2="771" stroke="#10B981" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="114" y="508.5" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="160" y="522.5" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">2020 TOP</ns0:text>
+<ns0:line x1="700" y1="96" x2="754" y2="96" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="700" y1="771" x2="754" y2="771" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="744" y1="96" x2="744" y2="771" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="698" y="423.5" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="744" y="437.5" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">2700 CEILING</ns0:text>
+<ns0:text x="800" y="64" fill="#10B981" font-family="DejaVu Sans" font-size="15.5" font-weight="bold">VIEW B — PLAN VIEW &amp; 110° DOOR SWING CLEARANCE</ns0:text>
+<ns0:rect x="830" y="140" width="460" height="45" fill="url(#wallHatch)" stroke="#64748B" stroke-width="1.5" />
+<ns0:text x="846" y="167" fill="#94A3B8" font-family="DejaVu Sans" font-size="12">STRUCTURAL MASONRY / PARTITION WALL (200 mm)</ns0:text>
+<ns0:rect x="940" y="185" width="240" height="72.5" fill="#1E293B" stroke="#E2E8F0" stroke-width="2" />
+<ns0:text x="1060.0" y="225.25" text-anchor="middle" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12" font-weight="bold">SMART DB CHASSIS (480 × 145)</ns0:text>
+<ns0:rect x="942" y="257.5" width="236" height="10" fill="#E7E2D8" stroke="#0F172A" stroke-width="1" />
+<ns0:path d="M 1176,262.5 A 232,232 0 0 1 864.7,480.5" fill="rgba(56,189,248,0.10)" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="6,4" />
+<ns0:line x1="944" y1="262.5" x2="864.7" y2="480.5" stroke="#E7E2D8" stroke-width="8" stroke-linecap="round" />
+<ns0:line x1="944" y1="262.5" x2="864.7" y2="480.5" stroke="#10B981" stroke-width="1.5" />
+<ns0:text x="1019" y="382.5" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">110° MAX SWING ARC</ns0:text>
+<ns0:text x="1019" y="400.5" fill="#94A3B8" font-family="DejaVu Sans" font-size="12">Clear Corridor Clearance ≥ 750 mm</ns0:text>
+<ns0:line x1="940" y1="185" x2="940" y2="110" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="1180" y1="185" x2="1180" y2="110" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="940" y1="120" x2="1180" y2="120" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="1012.0" y="109" width="96" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="1060.0" y="124" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">480 mm</ns0:text>
+<ns0:line x1="1180" y1="185" x2="1234" y2="185" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="1180" y1="267.5" x2="1234" y2="267.5" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="1224" y1="185" x2="1224" y2="267.5" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="1178" y="216.25" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="1224" y="230.25" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">145 mm</ns0:text>
+<ns0:line x1="1180" y1="185" x2="1305" y2="185" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="1180" y1="497.5" x2="1305" y2="497.5" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="1295" y1="185" x2="1295" y2="497.5" stroke="#F59E0B" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="1249" y="331.25" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="1295" y="345.25" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">625 mm SWING</ns0:text>
+<ns0:text x="800" y="555" fill="#10B981" font-family="DejaVu Sans" font-size="15.5" font-weight="bold">VIEW C — ENLARGED DETAIL: DOOR EDGE, SEAL &amp; TELEMETRY LIGHTBAR (SCALE 1:2)</ns0:text>
+<ns0:rect x="800" y="580" width="1060" height="348" rx="8" fill="#0D1626" stroke="#334155" stroke-width="1.5" />
+<ns0:polygon points="840,655 975,655 975,710 895,710 895,840 840,840" fill="#334155" stroke="#94A3B8" stroke-width="2" />
+<ns0:circle cx="930" cy="728" r="11" fill="#0F172A" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="979" y="667" width="18" height="44" rx="2" fill="#10B981" opacity="0.85" />
+<ns0:rect x="1003" y="667" width="380" height="32" rx="4" fill="#E7E2D8" stroke="#475569" stroke-width="2" />
+<ns0:rect x="1003" y="699" width="26" height="42" fill="#D6D0C4" stroke="#475569" stroke-width="1.5" />
+<ns0:rect x="1265" y="661" width="74" height="16" rx="2" fill="#475569" stroke="#E2E8F0" stroke-width="1.5" />
+<ns0:rect x="1003" y="798" width="400" height="12" fill="#1E3A5F" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:rect x="1135" y="754" width="42" height="44" fill="#64748B" stroke="#E2E8F0" stroke-width="1.5" />
+<ns0:line x1="1177" y1="699" x2="1222" y2="699" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="1177" y1="754" x2="1222" y2="754" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="1212" y1="699" x2="1212" y2="754" stroke="#10B981" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="1166" y="716.5" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="1212" y="730.5" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">11 mm NOM.</ns0:text>
+<ns0:line x1="1177" y1="699" x2="1330" y2="699" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="1177" y1="798" x2="1330" y2="798" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="1320" y1="699" x2="1320" y2="798" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="1274" y="738.5" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="1320" y="752.5" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">23 mm CAVITY</ns0:text>
+<ns0:circle cx="895" cy="677" r="4.5" fill="#38BDF8" />
+<ns0:polyline points="895,677 1426,636 1440,636" fill="none" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:text x="1446" y="633" text-anchor="start" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">6063-T5 Anodized Bezel (Brushed Graphite)</ns0:text>
+<ns0:text x="1446" y="649" text-anchor="start" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11">CNC 45° mitered trim, 1.5 mm shadow reveal</ns0:text>
+<ns0:circle cx="988" cy="689" r="4.5" fill="#10B981" />
+<ns0:polyline points="988,689 1426,694 1440,694" fill="none" stroke="#10B981" stroke-width="1.5" />
+<ns0:text x="1446" y="691" text-anchor="start" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">Micro-Perforated Telemetry Hairline</ns0:text>
+<ns0:text x="1446" y="707" text-anchor="start" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11">3-color diffused lightguide (Grid / Alert / Backup)</ns0:text>
+<ns0:circle cx="1302" cy="669" r="4.5" fill="#F59E0B" />
+<ns0:polyline points="1302,669 1426,752 1440,752" fill="none" stroke="#F59E0B" stroke-width="1.5" />
+<ns0:text x="1446" y="749" text-anchor="start" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">Flush Magnetic Detent Latch + Tamper Lock</ns0:text>
+<ns0:text x="1446" y="765" text-anchor="start" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11">Zero protruding hardware; child-safe release</ns0:text>
+<ns0:circle cx="930" cy="728" r="4.5" fill="#F59E0B" />
+<ns0:polyline points="930,728 1426,810 1440,810" fill="none" stroke="#F59E0B" stroke-width="1.5" />
+<ns0:text x="1446" y="807" text-anchor="start" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">EPDM Gasket (IP targets; untested)</ns0:text>
+<ns0:text x="1446" y="823" text-anchor="start" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11">Proposed perimeter seal; ingress tests required</ns0:text>
+<ns0:circle cx="1156" cy="776" r="4.5" fill="#10B981" />
+<ns0:polyline points="1156,776 1426,868 1440,868" fill="none" stroke="#10B981" stroke-width="1.5" />
+<ns0:text x="1446" y="865" text-anchor="start" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">11 mm Nominal Gap; IP2XC Target</ns0:text>
+<ns0:text x="1446" y="881" text-anchor="start" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11">Door closes cleanly even when MCBs tripped</ns0:text>
+<ns0:rect x="64" y="805" width="700" height="123" rx="8" fill="#0D1626" stroke="#334155" stroke-width="1.5" />
+<ns0:text x="84" y="833" fill="#38BDF8" font-family="DejaVu Sans" font-size="14" font-weight="bold">PRODUCTION MATERIALS &amp; FINISH SPECIFICATION (CMFP)</ns0:text>
+<ns0:text x="84" y="858" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5">• Outer Door: 1.6 mm CRCA Steel, Zinc-Phosphate + RAL 9002 Satin Alabaster Powder Coat (75 µm)</ns0:text>
+<ns0:text x="84" y="878" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5">• Architectural Bezel: 6063-T5 Extruded Aluminum, Brushed Dark Bronze-Graphite Anodized (15 µm)</ns0:text>
+<ns0:text x="84" y="898" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5">• Chassis Box: 1.5 mm CRCA Steel, RAL 7016 Micro-Textured Anthracite Epoxy-Polyester Coat</ns0:text>
+<ns0:text x="84" y="918" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5">• Internal Barriers: 2.0 / 2.5 mm UL94 V-0 Smoked Polycarbonate (PC-FR) &amp; Nomex Dielectric Sheet</ns0:text>
+</ns0:svg>

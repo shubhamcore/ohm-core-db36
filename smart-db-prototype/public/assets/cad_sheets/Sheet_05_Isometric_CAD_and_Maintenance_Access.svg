@@ -1,0 +1,134 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<ns0:defs>
+  <ns0:pattern id="minorGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <ns0:path d="M 24 0 L 0 0 0 24" fill="none" stroke="#182436" stroke-width="0.7" />
+  </ns0:pattern>
+  <ns0:pattern id="majorGrid" width="120" height="120" patternUnits="userSpaceOnUse">
+    <ns0:rect width="120" height="120" fill="url(#minorGrid)" />
+    <ns0:path d="M 120 0 L 0 0 0 120" fill="none" stroke="#21324A" stroke-width="1.2" />
+  </ns0:pattern>
+  <ns0:marker id="arrowStart" markerWidth="10" markerHeight="10" refX="2" refY="5" orient="auto">
+    <ns0:path d="M 10 1 L 0 5 L 10 9 z" fill="#38BDF8" />
+  </ns0:marker>
+  <ns0:marker id="arrowEnd" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+    <ns0:path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8" />
+  </ns0:marker>
+</ns0:defs>
+<ns0:rect width="1920" height="1080" fill="#0B111A" />
+<ns0:rect x="24" y="24" width="1872" height="1032" fill="#0F1724" stroke="#38BDF8" stroke-width="2" />
+<ns0:rect x="24" y="24" width="1872" height="932" fill="url(#majorGrid)" />
+<ns0:rect x="24" y="956" width="1872" height="100" fill="#0B1320" stroke="#38BDF8" stroke-width="2" />
+<ns0:line x1="440" y1="956" x2="440" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:line x1="1270" y1="956" x2="1270" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:line x1="1620" y1="956" x2="1620" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:text x="44" y="992" fill="#10B981" font-family="DejaVu Sans" font-size="14" font-weight="bold">SUSTLABS × TECHFEST IIT BOMBAY 2026-27</ns0:text>
+<ns0:text x="44" y="1022" fill="#E2E8F0" font-family="DejaVu Sans" font-size="22" font-weight="bold">OHM·CORE DB-36</ns0:text>
+<ns0:text x="44" y="1044" fill="#94A3B8" font-family="DejaVu Sans" font-size="12.5">3-Phase 415V Smart Distribution Board (36-Ch)</ns0:text>
+<ns0:text x="462" y="992" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">DRAWING TITLE</ns0:text>
+<ns0:text x="462" y="1022" fill="#E2E8F0" font-family="DejaVu Sans" font-size="17" font-weight="bold">2D ISOMETRIC CAD VIEWS: ENCLOSURE, VERTICAL STACK &amp; EXPLODED ASSEMBLY</ns0:text>
+<ns0:text x="462" y="1044" fill="#94A3B8" font-family="DejaVu Sans" font-size="12">True 30° Isometric Projection | Overall Dimensions | Stepped Stack Seams &amp; Front-Service Access</ns0:text>
+<ns0:text x="1290" y="992" fill="#38BDF8" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">UNITS / PROJECTION</ns0:text>
+<ns0:text x="1290" y="1022" fill="#E2E8F0" font-family="DejaVu Sans" font-size="15" font-weight="bold">MILLIMETERS (mm) | 30° ISO</ns0:text>
+<ns0:text x="1290" y="1044" fill="#94A3B8" font-family="DejaVu Sans" font-size="12">Scale: 1:10 / 1:14 | Rev: 3.1 Concept review</ns0:text>
+<ns0:text x="1644" y="992" fill="#38BDF8" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">SHEET NO.</ns0:text>
+<ns0:text x="1644" y="1034" fill="#10B981" font-family="DejaVu Sans" font-size="32" font-weight="bold">05</ns0:text>
+<ns0:text x="1760" y="1032" fill="#94A3B8" font-family="DejaVu Sans" font-size="14">OF 05</ns0:text>
+<ns0:text x="64" y="64" fill="#10B981" font-family="DejaVu Sans" font-size="15.5" font-weight="bold">VIEW A — STANDALONE SMART DB (30° ISOMETRIC)</ns0:text>
+<ns0:polygon points="380.5,786.4 434.5,755.2 434.5,342.4 380.5,373.6" fill="#1E293B" fill-opacity="1.0" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round" />
+<ns0:polygon points="181.0,258.4 380.5,373.6 434.5,342.4 235.0,227.2" fill="#475569" fill-opacity="1.0" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round" />
+<ns0:polygon points="181.0,671.2 380.5,786.4 380.5,373.6 181.0,258.4" fill="#334155" fill-opacity="1.0" stroke="#94A3B8" stroke-width="1.8" stroke-linejoin="round" />
+<ns0:polygon points="370.1,782.8 376.3,779.2 376.3,376.0 370.1,379.6" fill="#C8C1B4" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="178.9,269.2 370.1,379.6 376.3,376.0 185.1,265.6" fill="#F3EFE6" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="178.9,672.4 370.1,782.8 370.1,379.6 178.9,269.2" fill="#E7E2D8" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="363.9,770.1 368.0,772.5 368.0,388.5 363.9,386.1" fill="#10B981" />
+<ns0:ellipse cx="274.1" cy="516.6" rx="18" ry="20" transform="rotate(-18 274.1 516.6)" fill="#0B111A" stroke="#10B981" stroke-width="2.5" />
+<ns0:line x1="174.7" y1="674.8" x2="158.7" y2="720.8" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="374.3" y1="790.0" x2="358.3" y2="836.0" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="158.7" y1="720.8" x2="358.3" y2="836.0" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="216.5" y="768.4" width="84" height="20" rx="4" fill="#0B111A" stroke="#38BDF8" stroke-width="0.9" />
+<ns0:text x="258.5" y="782.4" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono" font-size="11.5" font-weight="bold">480 mm (W)</ns0:text>
+<ns0:line x1="235.0" y1="640.0" x2="159.0" y2="606.0" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="174.7" y1="674.8" x2="98.7" y2="640.8" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="159.0" y1="606.0" x2="98.7" y2="640.8" stroke="#F59E0B" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="86.9" y="613.4" width="84" height="20" rx="4" fill="#0B111A" stroke="#F59E0B" stroke-width="0.9" />
+<ns0:text x="128.9" y="627.4" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans Mono" font-size="11.5" font-weight="bold">145 mm (D)</ns0:text>
+<ns0:line x1="434.5" y1="755.2" x2="500.5" y2="755.2" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="434.5" y1="342.4" x2="500.5" y2="342.4" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="500.5" y1="755.2" x2="500.5" y2="342.4" stroke="#10B981" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="458.5" y="538.8" width="84" height="20" rx="4" fill="#0B111A" stroke="#10B981" stroke-width="0.9" />
+<ns0:text x="500.5" y="552.8" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans Mono" font-size="11.5" font-weight="bold">860 mm (H)</ns0:text>
+<ns0:text x="64" y="832" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12" font-weight="bold">• Concealed left hinge (110° swing)</ns0:text>
+<ns0:text x="64" y="854" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12" font-weight="bold">• Flush magnetic detent push-latch</ns0:text>
+<ns0:text x="64" y="876" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12" font-weight="bold">• Semi-flush trim reduces projection to 38 mm</ns0:text>
+<ns0:text x="640" y="64" fill="#10B981" font-family="DejaVu Sans" font-size="15.5" font-weight="bold">VIEW B — VERTICAL MONOLITH STACK (30° ISOMETRIC)</ns0:text>
+<ns0:polygon points="916.3,797.1 926.5,791.2 926.5,211.5 916.3,217.4" fill="#0F172A" fill-opacity="1.0" stroke="#64748B" stroke-width="1.4" stroke-linejoin="round" />
+<ns0:polygon points="782.1,139.9 916.3,217.4 926.5,211.5 792.3,134.0" fill="#334155" fill-opacity="1.0" stroke="#64748B" stroke-width="1.4" stroke-linejoin="round" />
+<ns0:polygon points="782.1,719.6 916.3,797.1 916.3,217.4 782.1,139.9" fill="#1E293B" fill-opacity="1.0" stroke="#64748B" stroke-width="1.4" stroke-linejoin="round" />
+<ns0:polygon points="872.9,816.0 913.7,792.5 913.7,637.5 872.9,661.0" fill="#B8B0A0" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="744.0,586.6 872.9,661.0 913.7,637.5 784.8,563.1" fill="#F3EFE6" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="744.0,741.6 872.9,816.0 872.9,661.0 744.0,586.6" fill="#E7E2D8" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="876.9,652.5 913.7,631.3 913.7,494.9 876.9,516.1" fill="#C2B9A8" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="748.0,441.7 876.9,516.1 913.7,494.9 784.8,420.5" fill="#F3EFE6" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="748.0,578.1 876.9,652.5 876.9,516.1 748.0,441.7" fill="#E7E2D8" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="884.9,505.3 913.7,488.7 913.7,222.1 884.9,238.7" fill="#CBC3B4" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="756.1,164.3 884.9,238.7 913.7,222.1 784.8,147.7" fill="#F3EFE6" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="756.1,430.9 884.9,505.3 884.9,238.7 756.1,164.3" fill="#E7E2D8" fill-opacity="1.0" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:ellipse cx="820.2" cy="338.0" rx="12" ry="13.5" fill="#0B111A" stroke="#10B981" stroke-width="2" />
+<ns0:ellipse cx="812.2" cy="547.3" rx="10" ry="11.5" fill="#0B111A" stroke="#F59E0B" stroke-width="2" />
+<ns0:line x1="923.9" y1="786.6" x2="987.9" y2="786.6" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="923.9" y1="216.2" x2="987.9" y2="216.2" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="987.9" y1="786.6" x2="987.9" y2="216.2" stroke="#10B981" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="945.9" y="491.4" width="84" height="20" rx="4" fill="#0B111A" stroke="#10B981" stroke-width="0.9" />
+<ns0:text x="987.9" y="505.4" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans Mono" font-size="11.5" font-weight="bold">1840 STACK</ns0:text>
+<ns0:line x1="744.0" y1="741.6" x2="730.0" y2="781.6" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="872.9" y1="816.0" x2="858.9" y2="856.0" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="730.0" y1="781.6" x2="858.9" y2="856.0" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="752.4" y="808.8" width="84" height="20" rx="4" fill="#0B111A" stroke="#38BDF8" stroke-width="0.9" />
+<ns0:text x="794.4" y="822.8" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono" font-size="11.5" font-weight="bold">480 DATUM</ns0:text>
+<ns0:line x1="795.0" y1="712.2" x2="710.0" y2="677.2" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="744.0" y1="741.6" x2="659.0" y2="706.6" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="710.0" y1="677.2" x2="659.0" y2="706.6" stroke="#F59E0B" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="642.5" y="681.9" width="84" height="20" rx="4" fill="#0B111A" stroke="#F59E0B" stroke-width="0.9" />
+<ns0:text x="684.5" y="695.9" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans Mono" font-size="11.5" font-weight="bold">190 mm</ns0:text>
+<ns0:line x1="795.0" y1="141.8" x2="717.0" y2="109.8" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="756.1" y1="164.3" x2="678.1" y2="132.3" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="717.0" y1="109.8" x2="678.1" y2="132.3" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="655.5" y="111.0" width="84" height="20" rx="4" fill="#0B111A" stroke="#38BDF8" stroke-width="0.9" />
+<ns0:text x="697.5" y="125.0" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono" font-size="11.5" font-weight="bold">145 mm</ns0:text>
+<ns0:text x="620" y="912" fill="#94A3B8" font-family="DejaVu Sans" font-size="12">180 mm floor clearance · 20 mm thermal gaps · 3-ch rear spine</ns0:text>
+<ns0:text x="1150" y="64" fill="#10B981" font-family="DejaVu Sans" font-size="15.5" font-weight="bold">VIEW C — EXPLODED INTERNAL ASSEMBLY (30° ISOMETRIC)</ns0:text>
+<ns0:polygon points="1739.4,588.8 1751.9,581.6 1751.9,272.0 1739.4,279.2" fill="#0F172A" fill-opacity="0.95" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1589.8,192.8 1739.4,279.2 1751.9,272.0 1602.2,185.6" fill="#334155" fill-opacity="0.95" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1589.8,502.4 1739.4,588.8 1739.4,279.2 1589.8,192.8" fill="#1E293B" fill-opacity="0.95" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1645.3,578.4 1652.1,574.4 1652.1,505.3 1645.3,509.2" fill="#064E3B" fill-opacity="0.95" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="1570.4,466.0 1645.3,509.2 1652.1,505.3 1577.3,462.1" fill="#10B981" fill-opacity="0.95" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="1570.4,535.2 1645.3,578.4 1645.3,509.2 1570.4,466.0" fill="#065F46" fill-opacity="0.95" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="1645.3,492.0 1652.1,488.0 1652.1,418.9 1645.3,422.8" fill="#064E3B" fill-opacity="0.95" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="1570.4,379.6 1645.3,422.8 1652.1,418.9 1577.3,375.7" fill="#10B981" fill-opacity="0.95" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="1570.4,448.8 1645.3,492.0 1645.3,422.8 1570.4,379.6" fill="#065F46" fill-opacity="0.95" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="1645.3,405.6 1652.1,401.6 1652.1,332.5 1645.3,336.4" fill="#064E3B" fill-opacity="0.95" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="1570.4,293.2 1645.3,336.4 1652.1,332.5 1577.3,289.3" fill="#10B981" fill-opacity="0.95" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="1570.4,362.4 1645.3,405.6 1645.3,336.4 1570.4,293.2" fill="#065F46" fill-opacity="0.95" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" />
+<ns0:polygon points="1628.4,652.9 1633.4,650.0 1633.4,340.4 1628.4,343.3" fill="#B45309" fill-opacity="0.55" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1478.8,256.9 1628.4,343.3 1633.4,340.4 1483.8,254.0" fill="#F59E0B" fill-opacity="0.55" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1478.8,566.5 1628.4,652.9 1628.4,343.3 1478.8,256.9" fill="#D97706" fill-opacity="0.55" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1548.6,699.0 1571.1,686.0 1571.1,376.4 1548.6,389.4" fill="#94A3B8" fill-opacity="0.95" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1399.0,303.0 1548.6,389.4 1571.1,376.4 1421.4,290.0" fill="#E2E8F0" fill-opacity="0.95" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1399.0,612.6 1548.6,699.0 1548.6,389.4 1399.0,303.0" fill="#CBD5E1" fill-opacity="0.95" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1503.7,724.9 1508.7,722.0 1508.7,412.4 1503.7,415.3" fill="#0284C7" fill-opacity="0.45" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1354.1,328.9 1503.7,415.3 1508.7,412.4 1359.1,326.0" fill="#7DD3FC" fill-opacity="0.45" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1354.1,638.5 1503.7,724.9 1503.7,415.3 1354.1,328.9" fill="#38BDF8" fill-opacity="0.45" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1440.1,761.6 1446.4,758.0 1446.4,448.4 1440.1,452.0" fill="#C8C1B4" fill-opacity="0.95" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1290.5,365.6 1440.1,452.0 1446.4,448.4 1296.7,362.0" fill="#F3EFE6" fill-opacity="0.95" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:polygon points="1290.5,675.2 1440.1,761.6 1440.1,452.0 1290.5,365.6" fill="#E7E2D8" fill-opacity="0.95" stroke="#64748B" stroke-width="1.3" stroke-linejoin="round" />
+<ns0:rect x="1150" y="725" width="705" height="202" rx="8" fill="#0D1626" stroke="#334155" stroke-width="1.5" />
+<ns0:text x="1172" y="754" fill="#38BDF8" font-family="DejaVu Sans" font-size="14" font-weight="bold">EXPLODED LAYER ORDER &amp; FRONT-SERVICE ACCESSIBILITY</ns0:text>
+<ns0:text x="1172" y="784" fill="#10B981" font-family="DejaVu Sans" font-size="12" font-weight="bold">Layer 1–2 (Rear SELV):</ns0:text>
+<ns0:text x="1348" y="784" fill="#E2E8F0" font-family="DejaVu Sans" font-size="10.5">1.5 mm CRCA Steel Box → 14 mm Standoffs → 3 × 240×192 mm (46,080 mm²) PCBs.</ns0:text>
+<ns0:text x="1172" y="818" fill="#10B981" font-family="DejaVu Sans" font-size="12" font-weight="bold">Layer 3–4 (Power Core):</ns0:text>
+<ns0:text x="1348" y="818" fill="#E2E8F0" font-family="DejaVu Sans" font-size="10.5">2 mm UL94 V-0 Shield → 35 mm DIN Chassis holding 1×3P MCB, 36×1P MCBs, 36×Relays &amp; 41 CTs.</ns0:text>
+<ns0:text x="1172" y="852" fill="#10B981" font-family="DejaVu Sans" font-size="12" font-weight="bold">Layer 5–6 (User Safety):</ns0:text>
+<ns0:text x="1348" y="852" fill="#E2E8F0" font-family="DejaVu Sans" font-size="10.5">Proposed shroud; 23 mm nominal cavity; 110° door swing requires physical fit verification.</ns0:text>
+<ns0:text x="1172" y="886" fill="#10B981" font-family="DejaVu Sans" font-size="12" font-weight="bold">35° Hinged Tray:</ns0:text>
+<ns0:text x="1348" y="886" fill="#E2E8F0" font-family="DejaVu Sans" font-size="10.5">Phase DIN trays tilt forward 35° on captive pivots to service rear PCBs from the front only.</ns0:text>
+</ns0:svg>

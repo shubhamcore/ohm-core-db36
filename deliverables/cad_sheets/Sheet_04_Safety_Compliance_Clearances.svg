@@ -1,0 +1,128 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<ns0:defs>
+  <ns0:pattern id="minorGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <ns0:path d="M 24 0 L 0 0 0 24" fill="none" stroke="#182436" stroke-width="0.7" />
+  </ns0:pattern>
+  <ns0:pattern id="majorGrid" width="120" height="120" patternUnits="userSpaceOnUse">
+    <ns0:rect width="120" height="120" fill="url(#minorGrid)" />
+    <ns0:path d="M 120 0 L 0 0 0 120" fill="none" stroke="#21324A" stroke-width="1.2" />
+  </ns0:pattern>
+  <ns0:pattern id="wallHatch" width="12" height="12" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+    <ns0:line x1="0" y1="0" x2="0" y2="12" stroke="#334155" stroke-width="1.5" />
+  </ns0:pattern>
+  <ns0:marker id="arrowStart" markerWidth="10" markerHeight="10" refX="2" refY="5" orient="auto">
+    <ns0:path d="M 10 1 L 0 5 L 10 9 z" fill="#38BDF8" />
+  </ns0:marker>
+  <ns0:marker id="arrowEnd" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+    <ns0:path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8" />
+  </ns0:marker>
+</ns0:defs>
+<ns0:rect width="1920" height="1080" fill="#0B111A" />
+<ns0:rect x="24" y="24" width="1872" height="1032" fill="#0F1724" stroke="#38BDF8" stroke-width="2" />
+<ns0:rect x="24" y="24" width="1872" height="932" fill="url(#majorGrid)" />
+<ns0:rect x="24" y="956" width="1872" height="100" fill="#0B1320" stroke="#38BDF8" stroke-width="2" />
+<ns0:line x1="440" y1="956" x2="440" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:line x1="1270" y1="956" x2="1270" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:line x1="1620" y1="956" x2="1620" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:text x="44" y="992" fill="#10B981" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">SUSTLABS × TECHFEST IIT BOMBAY 2026-27</ns0:text>
+<ns0:text x="44" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold">OHM·CORE DB-36</ns0:text>
+<ns0:text x="44" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5">3-Phase 415V Smart Distribution Board (36-Ch)</ns0:text>
+<ns0:text x="462" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold">DRAWING TITLE</ns0:text>
+<ns0:text x="462" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold">ELECTRICAL SAFETY, SEPARATION, CLEARANCES &amp; IP TARGETS</ns0:text>
+<ns0:text x="462" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">IEC 61439-3 / IEC 60664-1 review targets | IP42 / IP2XC proposed | No certification claimed</ns0:text>
+<ns0:text x="1290" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">UNITS / PROJECTION</ns0:text>
+<ns0:text x="1290" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold">MILLIMETERS (mm) | 1st ANGLE</ns0:text>
+<ns0:text x="1290" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">Scale: 1:2 (Section) / NTS | Rev: 3.1 Concept review</ns0:text>
+<ns0:text x="1644" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">SHEET NO.</ns0:text>
+<ns0:text x="1644" y="1034" fill="#10B981" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold">04</ns0:text>
+<ns0:text x="1760" y="1032" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">OF 05</ns0:text>
+<ns0:text x="72" y="58" fill="#10B981" font-family="DejaVu Sans" font-size="15.5" font-weight="bold">CONCEPT SECTION A-A: NOMINAL ZONES; COMPLETE DEPTH STACK-UP REQUIRED</ns0:text>
+<ns0:rect x="54" y="130" width="36" height="450" fill="url(#wallHatch)" stroke="#64748B" stroke-width="2" />
+<ns0:rect x="90" y="130" width="8" height="450" fill="#475569" stroke="#CBD5E1" stroke-width="1" />
+<ns0:rect x="98" y="205" width="53.60000000000001" height="16" fill="#CA8A04" />
+<ns0:rect x="98" y="490" width="53.60000000000001" height="16" fill="#CA8A04" />
+<ns0:rect x="151.60000000000002" y="175" width="10" height="360" fill="#064E3B" stroke="#10B981" stroke-width="2" />
+<ns0:rect x="102" y="240" width="114.4" height="230" fill="rgba(16,185,129,0.08)" stroke="#10B981" stroke-dasharray="4,3" />
+<ns0:text x="159.2" y="350" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">SELV ZONE</ns0:text>
+<ns0:text x="159.2" y="370" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="10.5">3.3V / 12V Sensing</ns0:text>
+<ns0:rect x="222.0" y="150" width="10" height="410" fill="#F59E0B" opacity="0.85" />
+<ns0:rect x="301.2" y="295" width="12" height="120" fill="#94A3B8" />
+<ns0:rect x="311.2" y="226" width="246.40000000000003" height="258" rx="4" fill="#CBD5E1" stroke="#0F172A" stroke-width="2" />
+<ns0:rect x="557.6" y="334" width="52.800000000000004" height="42" rx="3" fill="#EF4444" stroke="#0F172A" stroke-width="1.5" />
+<ns0:rect x="236.0" y="158" width="308.0" height="50" fill="rgba(239,68,68,0.09)" stroke="#EF4444" stroke-dasharray="4,3" />
+<ns0:text x="390.0" y="180" text-anchor="middle" fill="#EF4444" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">LV POWER ZONE (230/415V AC)</ns0:text>
+<ns0:text x="390.0" y="198" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="10.5">10 kA Icn | Reinforced Barriers</ns0:text>
+<ns0:rect x="553.6" y="140" width="11" height="186" fill="#38BDF8" opacity="0.8" />
+<ns0:rect x="553.6" y="384" width="11" height="186" fill="#38BDF8" opacity="0.8" />
+<ns0:rect x="712.0" y="130" width="16" height="450" rx="3" fill="#E7E2D8" stroke="#334155" stroke-width="2" />
+<ns0:circle cx="707.0" cy="144" r="6" fill="#F59E0B" />
+<ns0:circle cx="707.0" cy="566" r="6" fill="#F59E0B" />
+<ns0:line x1="90" y1="130" x2="90" y2="94" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="728.0" y1="130" x2="728.0" y2="94" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="90" y1="104" x2="728.0" y2="104" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="289.0" y="93" width="240" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="409.0" y="108" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">145 mm PROPOSED OUTSIDE DEPTH</ns0:text>
+<ns0:line x1="90" y1="580" x2="90" y2="618" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="222.0" y1="580" x2="222.0" y2="618" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="90" y1="608" x2="222.0" y2="608" stroke="#10B981" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="103.5" y="597" width="105" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="156.0" y="612" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">30 mm SELV</ns0:text>
+<ns0:line x1="222.0" y1="580" x2="222.0" y2="618" stroke="#EF4444" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="553.6" y1="580" x2="553.6" y2="618" stroke="#EF4444" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="222.0" y1="608" x2="553.6" y2="608" stroke="#EF4444" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="325.3" y="597" width="125" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="387.8" y="612" text-anchor="middle" fill="#EF4444" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">90 mm LV ZONE</ns0:text>
+<ns0:line x1="564.6" y1="580" x2="564.6" y2="618" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="712.0" y1="580" x2="712.0" y2="618" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="564.6" y1="608" x2="712.0" y2="608" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="575.8" y="597" width="125" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="638.3" y="612" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">23 mm DOOR GAP</ns0:text>
+<ns0:line x1="610.4" y1="355" x2="610.4" y2="345" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="712.0" y1="355" x2="712.0" y2="345" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="610.4" y1="355" x2="712.0" y2="355" stroke="#F59E0B" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="634.2" y="344" width="54" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="661.2" y="359" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">11 mm</ns0:text>
+<ns0:circle cx="227.0" cy="166" r="4.5" fill="#F59E0B" />
+<ns0:polyline points="227.0,166 766,154 780,154" fill="none" stroke="#F59E0B" stroke-width="1.5" />
+<ns0:text x="786" y="151" text-anchor="start" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">2.0 mm UL94 V-0 Dielectric Barrier + 14 mm Air</ns0:text>
+<ns0:text x="786" y="167" text-anchor="start" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11">Isolation target; full path assessment required</ns0:text>
+<ns0:circle cx="558.6" cy="225" r="4.5" fill="#38BDF8" />
+<ns0:polyline points="558.6,225 766,218 780,218" fill="none" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:text x="786" y="215" text-anchor="start" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">Proposed IP2XC Polycarbonate Dead-Front</ns0:text>
+<ns0:text x="786" y="231" text-anchor="start" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11">Captive fixings; verify access protection</ns0:text>
+<ns0:circle cx="720.0" cy="295" r="4.5" fill="#10B981" />
+<ns0:polyline points="720.0,295 766,282 780,282" fill="none" stroke="#10B981" stroke-width="1.5" />
+<ns0:text x="786" y="279" text-anchor="start" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">EPDM Seal: Indoor IP Targets, Untested</ns0:text>
+<ns0:text x="786" y="295" text-anchor="start" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11">Braided 6 mm² Cu door-to-chassis PE bonding strap</ns0:text>
+<ns0:rect x="780" y="340" width="1080" height="292" rx="8" fill="#0D1626" stroke="#334155" stroke-width="1.5" />
+<ns0:text x="802" y="372" fill="#10B981" font-family="DejaVu Sans" font-size="15" font-weight="bold">ELECTRICAL SAFETY &amp; STANDARDS VERIFICATION MATRIX</ns0:text>
+<ns0:text x="802" y="406" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">Assembly Standard</ns0:text>
+<ns0:text x="1005" y="406" fill="#F59E0B" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">IEC 61439-1 / IEC 61439-3</ns0:text>
+<ns0:text x="1245" y="406" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12">Domestic Distribution Board (DBO), 100A Incomer, 415V AC 3P+N+PE</ns0:text>
+<ns0:line x1="800" y1="422" x2="1840" y2="422" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="802" y="452" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">Ingress &amp; Impact</ns0:text>
+<ns0:text x="1005" y="452" fill="#F59E0B" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">IEC 60529 / IEC 62262</ns0:text>
+<ns0:text x="1245" y="452" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12">IP42 / IP2XC / IK08 proposed; physical tests required; no outdoor rating claimed</ns0:text>
+<ns0:line x1="800" y1="468" x2="1840" y2="468" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="802" y="498" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">Clearance &amp; Creepage</ns0:text>
+<ns0:text x="1005" y="498" fill="#F59E0B" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">IEC 60664-1 (Cat III)</ns0:text>
+<ns0:text x="1245" y="498" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12">Proposed 10 mm air / 8 mm creepage; verify insulation conditions and test voltages</ns0:text>
+<ns0:line x1="800" y1="514" x2="1840" y2="514" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="802" y="544" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">Residual Monitor / Arc Concept</ns0:text>
+<ns0:text x="1005" y="544" fill="#F59E0B" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">IEC 62020-1 / IEC 62606</ns0:text>
+<ns0:text x="1245" y="544" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12">CBCT monitoring cannot locate a channel; independent RCD/RCBO protection required</ns0:text>
+<ns0:line x1="800" y1="560" x2="1840" y2="560" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="802" y="590" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">Protective Earthing</ns0:text>
+<ns0:text x="1005" y="590" fill="#F59E0B" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">IS 3043 / IEC 60364</ns0:text>
+<ns0:text x="1245" y="590" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12">Dual M6 Brass Studs + 38-way PE Bar + 6 mm² Braided Door Strap</ns0:text>
+<ns0:rect x="72" y="660" width="1788" height="270" rx="8" fill="#0D1626" stroke="#334155" stroke-width="1.5" />
+<ns0:text x="96" y="694" fill="#F59E0B" font-family="DejaVu Sans" font-size="15" font-weight="bold">CRITICAL ENGINEERING ASSUMPTIONS &amp; VERIFICATION TEST PLAN (REQUIRED BY CHALLENGE BRIEF)</ns0:text>
+<ns0:text x="96" y="732" fill="#10B981" font-family="DejaVu Sans" font-size="13" font-weight="bold">A1. Environment &amp; IP Target:</ns0:text>
+<ns0:text x="342" y="732" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5">Indoor residential concept. IP42 / IP2XC are targets only; seals, probes and ingress tests remain open. Outdoor use needs a new assessment.</ns0:text>
+<ns0:text x="96" y="780" fill="#10B981" font-family="DejaVu Sans" font-size="13" font-weight="bold">A2. Load Diversity &amp; Thermal:</ns0:text>
+<ns0:text x="342" y="780" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5">Thermal result withdrawn: contact / MCB / busbar / PSU losses and diversity need validation. No universal 35 K limit or measured temperature rise is claimed.</ns0:text>
+<ns0:text x="96" y="828" fill="#10B981" font-family="DejaVu Sans" font-size="13" font-weight="bold">A3. Verification Required:</ns0:text>
+<ns0:text x="342" y="828" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5">Competent lab to select dielectric, impulse, thermal, IP, fault coordination and sensor tests. All remain planned, not completed.</ns0:text>
+<ns0:text x="96" y="876" fill="#10B981" font-family="DejaVu Sans" font-size="13" font-weight="bold">A4. 12 vs 36 SP MCB Scope:</ns0:text>
+<ns0:text x="342" y="876" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5">36 MCBs follow the 36-channel objective and 12-per-phase remark. Table Qty 12 is unresolved. Alternate protection arrangements require redesign.</ns0:text>
+</ns0:svg>

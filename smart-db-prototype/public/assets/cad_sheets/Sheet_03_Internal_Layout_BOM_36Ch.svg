@@ -1,0 +1,437 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<ns0:defs>
+  <ns0:pattern id="minorGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <ns0:path d="M 24 0 L 0 0 0 24" fill="none" stroke="#182436" stroke-width="0.7" />
+  </ns0:pattern>
+  <ns0:pattern id="majorGrid" width="120" height="120" patternUnits="userSpaceOnUse">
+    <ns0:rect width="120" height="120" fill="url(#minorGrid)" />
+    <ns0:path d="M 120 0 L 0 0 0 120" fill="none" stroke="#21324A" stroke-width="1.2" />
+  </ns0:pattern>
+  <ns0:pattern id="wallHatch" width="12" height="12" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+    <ns0:line x1="0" y1="0" x2="0" y2="12" stroke="#334155" stroke-width="1.5" />
+  </ns0:pattern>
+  <ns0:marker id="arrowStart" markerWidth="10" markerHeight="10" refX="2" refY="5" orient="auto">
+    <ns0:path d="M 10 1 L 0 5 L 10 9 z" fill="#38BDF8" />
+  </ns0:marker>
+  <ns0:marker id="arrowEnd" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+    <ns0:path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8" />
+  </ns0:marker>
+</ns0:defs>
+<ns0:rect width="1920" height="1080" fill="#0B111A" />
+<ns0:rect x="24" y="24" width="1872" height="1032" fill="#0F1724" stroke="#38BDF8" stroke-width="2" />
+<ns0:rect x="24" y="24" width="1872" height="932" fill="url(#majorGrid)" />
+<ns0:rect x="24" y="956" width="1872" height="100" fill="#0B1320" stroke="#38BDF8" stroke-width="2" />
+<ns0:line x1="440" y1="956" x2="440" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:line x1="1270" y1="956" x2="1270" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:line x1="1620" y1="956" x2="1620" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:text x="44" y="992" fill="#10B981" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">SUSTLABS × TECHFEST IIT BOMBAY 2026-27</ns0:text>
+<ns0:text x="44" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold">OHM·CORE DB-36</ns0:text>
+<ns0:text x="44" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5">3-Phase 415V Smart Distribution Board (36-Ch)</ns0:text>
+<ns0:text x="462" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold">DRAWING TITLE</ns0:text>
+<ns0:text x="462" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold">INTERNAL COMPONENT LAYOUT &amp; ENGINEERING ARCHITECTURE (36 CHANNELS)</ns0:text>
+<ns0:text x="462" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">1×3P MCB | 36×1P MCB (12/Ph) | 36×Relays | 3×46,080 mm² PCBs (240×192mm) | 41×CTs (3×12 + 4 Mains + 1 CBCT)</ns0:text>
+<ns0:text x="1290" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">UNITS / PROJECTION</ns0:text>
+<ns0:text x="1290" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold">MILLIMETERS (mm) | 1st ANGLE</ns0:text>
+<ns0:text x="1290" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">Scale: 1:3 (Chassis Front) / 1:4 (Rear Plane) | Rev: 3.1 Concept review</ns0:text>
+<ns0:text x="1644" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">SHEET NO.</ns0:text>
+<ns0:text x="1644" y="1034" fill="#10B981" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold">03</ns0:text>
+<ns0:text x="1760" y="1032" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">OF 05</ns0:text>
+<ns0:text x="90" y="58" fill="#10B981" font-family="DejaVu Sans" font-size="15" font-weight="bold">FRONT CHASSIS VIEW (480 × 860 mm)</ns0:text>
+<ns0:rect x="120" y="122" width="432.0" height="774.0" rx="4" fill="#111927" stroke="#64748B" stroke-width="3" />
+<ns0:rect x="128" y="130" width="416.0" height="758.0" fill="#0B111A" stroke="#334155" stroke-width="1.5" />
+<ns0:rect x="132" y="134" width="408.0" height="133.5" rx="3" fill="#131F30" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4,3" />
+<ns0:text x="140" y="150" fill="#38BDF8" font-family="DejaVu Sans" font-size="10.5" font-weight="bold">ZONE 0 — INCOMER, MAINS CTs, CBCT &amp; GATEWAY (155 mm)</ns0:text>
+<ns0:rect x="142" y="162" width="48.6" height="73.8" rx="2" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5" />
+<ns0:rect x="146" y="186" width="11" height="20" fill="#334155" />
+<ns0:rect x="161" y="186" width="11" height="20" fill="#334155" />
+<ns0:rect x="176" y="186" width="11" height="20" fill="#334155" />
+<ns0:text x="166.3" y="228" text-anchor="middle" fill="#0F172A" font-family="DejaVu Sans" font-size="8.5" font-weight="bold">3P 100A</ns0:text>
+<ns0:rect x="195.6" y="162" width="16.2" height="73.8" rx="2" fill="#94A3B8" stroke="#0F172A" stroke-width="1.5" />
+<ns0:text x="203.6" y="207" text-anchor="middle" fill="#0F172A" font-family="DejaVu Sans" font-size="9" font-weight="bold">N</ns0:text>
+<ns0:rect x="226" y="164" width="23" height="32" rx="4" fill="#1E293B" stroke="#EF4444" stroke-width="2" />
+<ns0:text x="237.5" y="184" text-anchor="middle" fill="#EF4444" font-family="DejaVu Sans" font-size="8" font-weight="bold">CT-R</ns0:text>
+<ns0:rect x="254" y="164" width="23" height="32" rx="4" fill="#1E293B" stroke="#F59E0B" stroke-width="2" />
+<ns0:text x="265.5" y="184" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans" font-size="8" font-weight="bold">CT-Y</ns0:text>
+<ns0:rect x="282" y="164" width="23" height="32" rx="4" fill="#1E293B" stroke="#3B82F6" stroke-width="2" />
+<ns0:text x="293.5" y="184" text-anchor="middle" fill="#3B82F6" font-family="DejaVu Sans" font-size="8" font-weight="bold">CT-B</ns0:text>
+<ns0:rect x="310" y="164" width="23" height="32" rx="4" fill="#1E293B" stroke="#CBD5E1" stroke-width="2" />
+<ns0:text x="321.5" y="184" text-anchor="middle" fill="#CBD5E1" font-family="DejaVu Sans" font-size="8" font-weight="bold">CT-N</ns0:text>
+<ns0:circle cx="282" cy="228" r="18" fill="#1E293B" stroke="#10B981" stroke-width="2.5" />
+<ns0:circle cx="282" cy="228" r="8" fill="#0B111A" stroke="#64748B" stroke-width="1.5" />
+<ns0:text x="334" y="232" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">CBCT (#41)</ns0:text>
+<ns0:rect x="372" y="160" width="158" height="17" rx="2" fill="#CA8A04" stroke="#FEF08A" stroke-width="1" />
+<ns0:text x="451" y="172" text-anchor="middle" fill="#0F172A" font-family="DejaVu Sans" font-size="9" font-weight="bold">PE EARTH BAR (38-WAY M6)</ns0:text>
+<ns0:rect x="372" y="182" width="158" height="17" rx="2" fill="#3B82F6" stroke="#93C5FD" stroke-width="1" />
+<ns0:text x="451" y="194" text-anchor="middle" fill="#FFFFFF" font-family="DejaVu Sans" font-size="9" font-weight="bold">NEUTRAL BAR (38-WAY)</ns0:text>
+<ns0:rect x="388" y="206" width="142" height="44" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1.5" />
+<ns0:text x="459" y="226" text-anchor="middle" fill="#FFFFFF" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">OHM EDGE GATEWAY</ns0:text>
+<ns0:text x="459" y="240" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans" font-size="8.5">+ Dual Isolated 12V/5V PSU</ns0:text>
+<ns0:rect x="136" y="271.5" width="36.0" height="570.5" fill="#1E293B" stroke="#475569" stroke-width="1.5" />
+<ns0:rect x="500.0" y="271.5" width="36.0" height="570.5" fill="#1E293B" stroke="#475569" stroke-width="1.5" />
+<ns0:rect x="180" y="271.5" width="312.0" height="187.20000000000002" rx="3" fill="#0F172A" stroke="#EF4444" stroke-width="1.4" />
+<ns0:text x="188" y="281.5" fill="#EF4444" font-family="DejaVu Sans" font-size="8.2" font-weight="bold">PHASE R (L1) — CH 01..12</ns0:text>
+<ns0:rect x="238.8" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="241.3" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="246.09" y1="362.4" x2="246.09" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="238.8" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="246.09" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="255.0" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="257.5" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="262.29" y1="362.4" x2="262.29" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="255.0" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="262.29" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="271.2" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="273.7" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="278.49" y1="362.4" x2="278.49" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="271.2" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="278.49" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="287.40000000000003" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="289.90000000000003" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="294.69000000000005" y1="362.4" x2="294.69000000000005" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="287.40000000000003" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="294.69000000000005" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="303.6" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="306.1" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="310.89000000000004" y1="362.4" x2="310.89000000000004" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="303.6" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="310.89000000000004" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="319.8" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="322.3" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="327.09000000000003" y1="362.4" x2="327.09000000000003" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="319.8" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="327.09000000000003" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="336.0" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="338.5" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="343.29" y1="362.4" x2="343.29" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="336.0" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="343.29" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="352.20000000000005" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="354.70000000000005" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="359.49000000000007" y1="362.4" x2="359.49000000000007" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="352.20000000000005" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="359.49000000000007" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="368.4" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="370.9" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="375.69" y1="362.4" x2="375.69" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="368.4" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="375.69" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="384.6" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="387.1" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="391.89000000000004" y1="362.4" x2="391.89000000000004" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="384.6" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="391.89000000000004" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="400.8" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="403.3" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="408.09000000000003" y1="362.4" x2="408.09000000000003" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="400.8" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="408.09000000000003" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="417.0" y="285.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="419.5" y="309.3" width="9.58" height="12" fill="#EF4444" />
+<ns0:line x1="424.29" y1="362.4" x2="424.29" y2="366.0" stroke="#EF4444" stroke-width="2" />
+<ns0:rect x="417.0" y="366.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="424.29" cy="386.7" r="2.2" fill="#10B981" />
+<ns0:rect x="234.8" y="438.9" width="201.6" height="23.400000000000002" rx="3" fill="#020617" stroke="#10B981" stroke-width="1.5" />
+<ns0:circle cx="246.0" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="262.2" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="278.4" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="294.6" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="310.8" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="327.0" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="343.2" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="359.40000000000003" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="375.59999999999997" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="391.8" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="408.0" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="424.2" cy="450.59999999999997" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:rect x="454.8" y="298.5" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="304.08" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="309.65999999999997" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="315.24" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="320.82" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="326.4" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="331.98" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="337.56" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="343.14" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="348.72" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="354.3" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="359.88" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:text x="473.7" y="379.5" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="6.5">TERM ×12</ns0:text>
+<ns0:rect x="180" y="465.0" width="312.0" height="187.20000000000002" rx="3" fill="#0F172A" stroke="#F59E0B" stroke-width="1.4" />
+<ns0:text x="188" y="475.0" fill="#F59E0B" font-family="DejaVu Sans" font-size="8.2" font-weight="bold">PHASE Y (L2) — CH 13..24</ns0:text>
+<ns0:rect x="238.8" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="241.3" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="246.09" y1="555.9" x2="246.09" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="238.8" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="246.09" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="255.0" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="257.5" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="262.29" y1="555.9" x2="262.29" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="255.0" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="262.29" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="271.2" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="273.7" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="278.49" y1="555.9" x2="278.49" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="271.2" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="278.49" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="287.40000000000003" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="289.90000000000003" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="294.69000000000005" y1="555.9" x2="294.69000000000005" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="287.40000000000003" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="294.69000000000005" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="303.6" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="306.1" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="310.89000000000004" y1="555.9" x2="310.89000000000004" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="303.6" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="310.89000000000004" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="319.8" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="322.3" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="327.09000000000003" y1="555.9" x2="327.09000000000003" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="319.8" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="327.09000000000003" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="336.0" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="338.5" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="343.29" y1="555.9" x2="343.29" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="336.0" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="343.29" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="352.20000000000005" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="354.70000000000005" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="359.49000000000007" y1="555.9" x2="359.49000000000007" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="352.20000000000005" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="359.49000000000007" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="368.4" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="370.9" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="375.69" y1="555.9" x2="375.69" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="368.4" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="375.69" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="384.6" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="387.1" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="391.89000000000004" y1="555.9" x2="391.89000000000004" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="384.6" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="391.89000000000004" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="400.8" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="403.3" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="408.09000000000003" y1="555.9" x2="408.09000000000003" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="400.8" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="408.09000000000003" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="417.0" y="479.4" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="419.5" y="502.8" width="9.58" height="12" fill="#F59E0B" />
+<ns0:line x1="424.29" y1="555.9" x2="424.29" y2="559.5" stroke="#F59E0B" stroke-width="2" />
+<ns0:rect x="417.0" y="559.5" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="424.29" cy="580.2" r="2.2" fill="#10B981" />
+<ns0:rect x="234.8" y="632.4" width="201.6" height="23.400000000000002" rx="3" fill="#020617" stroke="#10B981" stroke-width="1.5" />
+<ns0:circle cx="246.0" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="262.2" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="278.4" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="294.6" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="310.8" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="327.0" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="343.2" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="359.40000000000003" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="375.59999999999997" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="391.8" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="408.0" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="424.2" cy="644.1" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:rect x="454.8" y="492.0" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="497.58" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="503.15999999999997" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="508.74" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="514.32" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="519.9" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="525.48" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="531.06" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="536.64" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="542.22" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="547.8" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="553.38" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:text x="473.7" y="573.0" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="6.5">TERM ×12</ns0:text>
+<ns0:rect x="180" y="658.5" width="312.0" height="187.20000000000002" rx="3" fill="#0F172A" stroke="#3B82F6" stroke-width="1.4" />
+<ns0:text x="188" y="668.5" fill="#3B82F6" font-family="DejaVu Sans" font-size="8.2" font-weight="bold">PHASE B (L3) — CH 25..36</ns0:text>
+<ns0:rect x="238.8" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="241.3" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="246.09" y1="749.4" x2="246.09" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="238.8" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="246.09" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="255.0" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="257.5" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="262.29" y1="749.4" x2="262.29" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="255.0" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="262.29" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="271.2" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="273.7" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="278.49" y1="749.4" x2="278.49" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="271.2" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="278.49" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="287.40000000000003" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="289.90000000000003" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="294.69000000000005" y1="749.4" x2="294.69000000000005" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="287.40000000000003" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="294.69000000000005" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="303.6" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="306.1" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="310.89000000000004" y1="749.4" x2="310.89000000000004" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="303.6" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="310.89000000000004" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="319.8" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="322.3" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="327.09000000000003" y1="749.4" x2="327.09000000000003" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="319.8" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="327.09000000000003" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="336.0" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="338.5" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="343.29" y1="749.4" x2="343.29" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="336.0" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="343.29" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="352.20000000000005" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="354.70000000000005" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="359.49000000000007" y1="749.4" x2="359.49000000000007" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="352.20000000000005" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="359.49000000000007" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="368.4" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="370.9" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="375.69" y1="749.4" x2="375.69" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="368.4" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="375.69" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="384.6" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="387.1" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="391.89000000000004" y1="749.4" x2="391.89000000000004" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="384.6" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="391.89000000000004" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="400.8" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="403.3" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="408.09000000000003" y1="749.4" x2="408.09000000000003" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="400.8" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="408.09000000000003" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="417.0" y="672.9" width="14.58" height="76.5" rx="1.5" fill="#E2E8F0" stroke="#0F172A" stroke-width="0.9" />
+<ns0:rect x="419.5" y="696.3" width="9.58" height="12" fill="#3B82F6" />
+<ns0:line x1="424.29" y1="749.4" x2="424.29" y2="753.0" stroke="#3B82F6" stroke-width="2" />
+<ns0:rect x="417.0" y="753.0" width="14.58" height="70.2" rx="1.5" fill="#CBD5E1" stroke="#0F172A" stroke-width="0.9" />
+<ns0:circle cx="424.29" cy="773.7" r="2.2" fill="#10B981" />
+<ns0:rect x="234.8" y="825.9" width="201.6" height="23.400000000000002" rx="3" fill="#020617" stroke="#10B981" stroke-width="1.5" />
+<ns0:circle cx="246.0" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="262.2" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="278.4" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="294.6" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="310.8" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="327.0" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="343.2" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="359.40000000000003" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="375.59999999999997" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="391.8" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="408.0" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:circle cx="424.2" cy="837.6" r="4.2" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+<ns0:rect x="454.8" y="685.5" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="691.08" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="696.66" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="702.24" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="707.82" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="713.4" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="718.98" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="724.56" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="730.14" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="735.72" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="741.3" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:rect x="454.8" y="746.88" width="37.800000000000004" height="5.4" fill="#475569" stroke="#94A3B8" stroke-width="0.4" />
+<ns0:text x="473.7" y="766.5" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="6.5">TERM ×12</ns0:text>
+<ns0:rect x="132" y="852.0" width="408.0" height="45.0" rx="3" fill="#131F30" stroke="#475569" stroke-width="1.2" />
+<ns0:text x="336.0" y="878.0" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="10.5" font-weight="bold">ZONE 4 — GLAND PLATE &amp; INVERTER UMBILICAL (57 mm)</ns0:text>
+<ns0:line x1="120" y1="122" x2="120" y2="86" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="552.0" y1="122" x2="552.0" y2="86" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="120" y1="96" x2="552.0" y2="96" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="288.0" y="85" width="96" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="336.0" y="100" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">480 mm</ns0:text>
+<ns0:line x1="120" y1="122" x2="56" y2="122" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="120" y1="896.0" x2="56" y2="896.0" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="66" y1="122" x2="66" y2="896.0" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="20" y="499.0" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="66" y="513.0" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">860 mm</ns0:text>
+<ns0:text x="650" y="58" fill="#10B981" font-family="DejaVu Sans" font-size="15" font-weight="bold">REAR SELV PLANE (3 × 46,080 mm²)</ns0:text>
+<ns0:rect x="650" y="96" width="360" height="620" rx="4" fill="#0D1626" stroke="#475569" stroke-width="2" />
+<ns0:text x="830.0" y="122" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans" font-size="11" font-weight="bold">BEHIND 2 mm UL94 V-0 DIELECTRIC SHIELD</ns0:text>
+<ns0:rect x="694" y="154" width="272" height="148" rx="4" fill="#064E3B" stroke="#10B981" stroke-width="2" />
+<ns0:rect x="712" y="172" width="104" height="32" fill="#0F172A" stroke="#34D399" stroke-width="1" />
+<ns0:text x="764" y="192" text-anchor="middle" fill="#34D399" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">Proposed DSP</ns0:text>
+<ns0:rect x="832" y="172" width="116" height="32" fill="#0F172A" stroke="#38BDF8" stroke-width="1" />
+<ns0:text x="890" y="192" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">12× H-BRIDGE</ns0:text>
+<ns0:rect x="712" y="216" width="236" height="26" fill="#0F172A" stroke="#F59E0B" stroke-width="1" />
+<ns0:text x="830" y="233" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">24-BIT SIMULTANEOUS AFE (12 CT CH)</ns0:text>
+<ns0:text x="830" y="268" text-anchor="middle" fill="#E2E8F0" font-family="DejaVu Sans" font-size="10.5" font-weight="bold">PCB-R (240 × 192 mm = 46,080 mm²)</ns0:text>
+<ns0:text x="830" y="286" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="9.5">Isolated RS485 target; untested</ns0:text>
+<ns0:rect x="694" y="326" width="272" height="148" rx="4" fill="#064E3B" stroke="#10B981" stroke-width="2" />
+<ns0:rect x="712" y="344" width="104" height="32" fill="#0F172A" stroke="#34D399" stroke-width="1" />
+<ns0:text x="764" y="364" text-anchor="middle" fill="#34D399" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">Proposed DSP</ns0:text>
+<ns0:rect x="832" y="344" width="116" height="32" fill="#0F172A" stroke="#38BDF8" stroke-width="1" />
+<ns0:text x="890" y="364" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">12× H-BRIDGE</ns0:text>
+<ns0:rect x="712" y="388" width="236" height="26" fill="#0F172A" stroke="#F59E0B" stroke-width="1" />
+<ns0:text x="830" y="405" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">24-BIT SIMULTANEOUS AFE (12 CT CH)</ns0:text>
+<ns0:text x="830" y="440" text-anchor="middle" fill="#E2E8F0" font-family="DejaVu Sans" font-size="10.5" font-weight="bold">PCB-Y (240 × 192 mm = 46,080 mm²)</ns0:text>
+<ns0:text x="830" y="458" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="9.5">Isolated RS485 target; untested</ns0:text>
+<ns0:rect x="694" y="498" width="272" height="148" rx="4" fill="#064E3B" stroke="#10B981" stroke-width="2" />
+<ns0:rect x="712" y="516" width="104" height="32" fill="#0F172A" stroke="#34D399" stroke-width="1" />
+<ns0:text x="764" y="536" text-anchor="middle" fill="#34D399" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">Proposed DSP</ns0:text>
+<ns0:rect x="832" y="516" width="116" height="32" fill="#0F172A" stroke="#38BDF8" stroke-width="1" />
+<ns0:text x="890" y="536" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">12× H-BRIDGE</ns0:text>
+<ns0:rect x="712" y="560" width="236" height="26" fill="#0F172A" stroke="#F59E0B" stroke-width="1" />
+<ns0:text x="830" y="577" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans" font-size="9.5" font-weight="bold">24-BIT SIMULTANEOUS AFE (12 CT CH)</ns0:text>
+<ns0:text x="830" y="612" text-anchor="middle" fill="#E2E8F0" font-family="DejaVu Sans" font-size="10.5" font-weight="bold">PCB-B (240 × 192 mm = 46,080 mm²)</ns0:text>
+<ns0:text x="830" y="630" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="9.5">Isolated RS485 target; untested</ns0:text>
+<ns0:text x="830.0" y="698" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans" font-size="11" font-weight="bold">ZERO AC FIELD WIRING CROSSES SELV PCBs</ns0:text>
+<ns0:text x="1050" y="58" fill="#10B981" font-family="DejaVu Sans" font-size="15" font-weight="bold">COMPONENT ACCOUNTING (CONCEPT)</ns0:text>
+<ns0:rect x="1050" y="96" width="810" height="432" rx="8" fill="#0D1626" stroke="#334155" stroke-width="1.5" />
+<ns0:rect x="1050" y="96" width="810" height="40" rx="6" fill="#162235" />
+<ns0:text x="1070" y="122" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">Component</ns0:text>
+<ns0:text x="1305" y="122" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">PS Req</ns0:text>
+<ns0:text x="1400" y="122" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">Design Qty</ns0:text>
+<ns0:text x="1515" y="122" fill="#38BDF8" font-family="DejaVu Sans" font-size="13" font-weight="bold">Dimensions / Placement</ns0:text>
+<ns0:line x1="1062" y1="174" x2="1848" y2="174" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="1070" y="160" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">Three-Pole Main MCB</ns0:text>
+<ns0:text x="1305" y="160" fill="#94A3B8" font-family="DejaVu Sans Mono" font-size="12.5">1</ns0:text>
+<ns0:text x="1400" y="160" fill="#10B981" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">1</ns0:text>
+<ns0:text x="1515" y="160" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">54×85×73 mm | Zone 0 Incomer (100A 10kA)</ns0:text>
+<ns0:line x1="1062" y1="221" x2="1848" y2="221" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="1070" y="207" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">Single-Pole MCBs</ns0:text>
+<ns0:text x="1305" y="207" fill="#94A3B8" font-family="DejaVu Sans Mono" font-size="12.5">12/phase</ns0:text>
+<ns0:text x="1400" y="207" fill="#10B981" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">36 (12×3)*</ns0:text>
+<ns0:text x="1515" y="207" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">18×85×73 mm ea | 1:1 on R, Y, B top rails</ns0:text>
+<ns0:line x1="1062" y1="268" x2="1848" y2="268" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="1070" y="254" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">Single-Pole Latching Relays</ns0:text>
+<ns0:text x="1305" y="254" fill="#94A3B8" font-family="DejaVu Sans Mono" font-size="12.5">36</ns0:text>
+<ns0:text x="1400" y="254" fill="#10B981" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">36</ns0:text>
+<ns0:text x="1515" y="254" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">18×78×62 mm ea | 1:1 below MCBs (0W hold)</ns0:text>
+<ns0:line x1="1062" y1="315" x2="1848" y2="315" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="1070" y="301" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">Phase Intelligence PCBs</ns0:text>
+<ns0:text x="1305" y="301" fill="#94A3B8" font-family="DejaVu Sans Mono" font-size="12.5">3 (~46,080)</ns0:text>
+<ns0:text x="1400" y="301" fill="#10B981" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">3</ns0:text>
+<ns0:text x="1515" y="301" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">240×192 mm (46,080 mm² exact) | Rear SELV</ns0:text>
+<ns0:line x1="1062" y1="362" x2="1848" y2="362" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="1070" y="348" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">Channel Current Transf.</ns0:text>
+<ns0:text x="1305" y="348" fill="#94A3B8" font-family="DejaVu Sans Mono" font-size="12.5">36 (3×12)</ns0:text>
+<ns0:text x="1400" y="348" fill="#10B981" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">36 (3 Bars)</ns0:text>
+<ns0:text x="1515" y="348" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">3× 12-CT Monoblock (224×26×24 mm)</ns0:text>
+<ns0:line x1="1062" y1="409" x2="1848" y2="409" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="1070" y="395" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">Mains CTs (R, Y, B, N)</ns0:text>
+<ns0:text x="1305" y="395" fill="#94A3B8" font-family="DejaVu Sans Mono" font-size="12.5">4</ns0:text>
+<ns0:text x="1400" y="395" fill="#10B981" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">4</ns0:text>
+<ns0:text x="1515" y="395" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">22×28×28 mm toroidal | Zone 0 Riser</ns0:text>
+<ns0:line x1="1062" y1="456" x2="1848" y2="456" stroke="#1E293B" stroke-width="1" />
+<ns0:text x="1070" y="442" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">Earth Leakage CBCT</ns0:text>
+<ns0:text x="1305" y="442" fill="#94A3B8" font-family="DejaVu Sans Mono" font-size="12.5">1</ns0:text>
+<ns0:text x="1400" y="442" fill="#10B981" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">1</ns0:text>
+<ns0:text x="1515" y="442" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">48mm OD toroidal | Encompasses R+Y+B+N</ns0:text>
+<ns0:rect x="1058" y="463" width="794" height="38" rx="4" fill="#064E3B" opacity="0.6" />
+<ns0:text x="1070" y="489" fill="#10B981" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">TOTAL CTs ACCOUNTED</ns0:text>
+<ns0:text x="1305" y="489" fill="#94A3B8" font-family="DejaVu Sans Mono" font-size="12.5">41</ns0:text>
+<ns0:text x="1400" y="489" fill="#10B981" font-family="DejaVu Sans Mono" font-size="12.5" font-weight="bold">41 (count only)</ns0:text>
+<ns0:text x="1515" y="489" fill="#10B981" font-family="DejaVu Sans" font-size="11.5">36 Channel + 4 Mains + 1 CBCT = 41</ns0:text>
+<ns0:rect x="1050" y="550" width="810" height="378" rx="8" fill="#0D1626" stroke="#334155" stroke-width="1.5" />
+<ns0:text x="1074" y="584" fill="#F59E0B" font-family="DejaVu Sans" font-size="14" font-weight="bold">* ENGINEERING CLARIFICATION &amp; SERVICEABILITY ARCHITECTURE</ns0:text>
+<ns0:text x="1074" y="618" fill="#10B981" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">1. Brief Quantity Conflict:</ns0:text>
+<ns0:text x="1074" y="637" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">36 channels imply 36 MCBs; table says 12. Organizer clarification remains open; no alternate topology assumed.</ns0:text>
+<ns0:text x="1074" y="678" fill="#10B981" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">2. Zero-Spaghetti 1:1 Drop:</ns0:text>
+<ns0:text x="1074" y="697" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">MCB → 15 mm straight copper jumper → Latching Relay → 12-CT Monoblock → Outgoing Spring Terminal.</ns0:text>
+<ns0:text x="1074" y="738" fill="#10B981" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">3. Front-Only Maintenance:</ns0:text>
+<ns0:text x="1074" y="757" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">Proposed removable shroud and hinged DIN trays; service only after isolation and proving dead.</ns0:text>
+<ns0:text x="1074" y="798" fill="#10B981" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">4. Nominal Door Closure:</ns0:text>
+<ns0:text x="1074" y="817" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">12 mm assumed toggle projection within 23 mm cavity; confirm 11 mm gap on a tolerance-aware physical build.</ns0:text>
+<ns0:text x="1074" y="858" fill="#10B981" font-family="DejaVu Sans" font-size="12.5" font-weight="bold">5. Standby Heat Budget:</ns0:text>
+<ns0:text x="1074" y="877" fill="#E2E8F0" font-family="DejaVu Sans" font-size="11.5">Bistable coils need no hold power; contact, driver, MCB and busbar losses still require measurement.</ns0:text>
+</ns0:svg>

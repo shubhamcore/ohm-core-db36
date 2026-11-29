@@ -1,0 +1,138 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<ns0:defs>
+  <ns0:pattern id="minorGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <ns0:path d="M 24 0 L 0 0 0 24" fill="none" stroke="#182436" stroke-width="0.7" />
+  </ns0:pattern>
+  <ns0:pattern id="majorGrid" width="120" height="120" patternUnits="userSpaceOnUse">
+    <ns0:rect width="120" height="120" fill="url(#minorGrid)" />
+    <ns0:path d="M 120 0 L 0 0 0 120" fill="none" stroke="#21324A" stroke-width="1.2" />
+  </ns0:pattern>
+  <ns0:pattern id="wallHatch" width="12" height="12" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+    <ns0:line x1="0" y1="0" x2="0" y2="12" stroke="#334155" stroke-width="1.5" />
+  </ns0:pattern>
+  <ns0:marker id="arrowStart" markerWidth="10" markerHeight="10" refX="2" refY="5" orient="auto">
+    <ns0:path d="M 10 1 L 0 5 L 10 9 z" fill="#38BDF8" />
+  </ns0:marker>
+  <ns0:marker id="arrowEnd" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+    <ns0:path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8" />
+  </ns0:marker>
+</ns0:defs>
+<ns0:rect width="1920" height="1080" fill="#0B111A" />
+<ns0:rect x="24" y="24" width="1872" height="1032" fill="#0F1724" stroke="#38BDF8" stroke-width="2" />
+<ns0:rect x="24" y="24" width="1872" height="932" fill="url(#majorGrid)" />
+<ns0:rect x="24" y="956" width="1872" height="100" fill="#0B1320" stroke="#38BDF8" stroke-width="2" />
+<ns0:line x1="440" y1="956" x2="440" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:line x1="1270" y1="956" x2="1270" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:line x1="1620" y1="956" x2="1620" y2="1056" stroke="#38BDF8" stroke-width="1.5" />
+<ns0:text x="44" y="992" fill="#10B981" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">SUSTLABS × TECHFEST IIT BOMBAY 2026-27</ns0:text>
+<ns0:text x="44" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold">OHM·CORE DB-36</ns0:text>
+<ns0:text x="44" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5">3-Phase 415V Smart Distribution Board (36-Ch)</ns0:text>
+<ns0:text x="462" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold">DRAWING TITLE</ns0:text>
+<ns0:text x="462" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold">INVERTER &amp; BATTERY VERTICAL WALL-MOUNT INTEGRATION</ns0:text>
+<ns0:text x="462" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">Unified 480 mm Datum Stack | Stepped Depth Management (145→175→190 mm) | Concealed AC/DC Rear Raceway Spine</ns0:text>
+<ns0:text x="1290" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">UNITS / PROJECTION</ns0:text>
+<ns0:text x="1290" y="1022" fill="#E2E8F0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold">MILLIMETERS (mm) | 1st ANGLE</ns0:text>
+<ns0:text x="1290" y="1044" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12">Scale: 1:10 | Rev: 3.1 Concept review</ns0:text>
+<ns0:text x="1644" y="992" fill="#38BDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="bold">SHEET NO.</ns0:text>
+<ns0:text x="1644" y="1034" fill="#10B981" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold">02</ns0:text>
+<ns0:text x="1760" y="1032" fill="#94A3B8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14">OF 05</ns0:text>
+<ns0:text x="72" y="64" fill="#10B981" font-family="DejaVu Sans" font-size="15.5" font-weight="bold">FRONT ELEVATION (480 mm DATUM)</ns0:text>
+<ns0:line x1="64" y1="890" x2="460" y2="890" stroke="#E2E8F0" stroke-width="3" />
+<ns0:rect x="150" y="155.60000000000002" width="192.79999999999998" height="691.1999999999999" rx="4" fill="#1E293B" stroke="#475569" stroke-width="1.5" />
+<ns0:rect x="160" y="645.2" width="172.79999999999998" height="180.0" rx="5" fill="#E7E2D8" stroke="#334155" stroke-width="2.5" />
+<ns0:text x="246.39999999999998" y="731.6" text-anchor="middle" fill="#0F172A" font-family="DejaVu Sans" font-size="13.5" font-weight="bold">LiFePO4 BATTERY</ns0:text>
+<ns0:text x="246.39999999999998" y="747.8" text-anchor="middle" fill="#475569" font-family="DejaVu Sans" font-size="11">10.24 kWh | 51.2V 200Ah</ns0:text>
+<ns0:rect x="160" y="479.6" width="172.79999999999998" height="158.4" rx="5" fill="#E7E2D8" stroke="#334155" stroke-width="2.5" />
+<ns0:circle cx="246.39999999999998" cy="558.8" r="15" fill="#0B111A" stroke="#334155" stroke-width="2" />
+<ns0:text x="246.39999999999998" y="594.8" text-anchor="middle" fill="#0F172A" font-family="DejaVu Sans" font-size="13" font-weight="bold">HYBRID INVERTER</ns0:text>
+<ns0:text x="246.39999999999998" y="609.2" text-anchor="middle" fill="#475569" font-family="DejaVu Sans" font-size="11">10 kW 3-Phase MPPT</ns0:text>
+<ns0:rect x="160" y="162.80000000000007" width="172.79999999999998" height="309.59999999999997" rx="5" fill="#E7E2D8" stroke="#334155" stroke-width="2.5" />
+<ns0:rect x="323.79999999999995" y="170.0" width="4" height="295.2" rx="2" fill="#10B981" />
+<ns0:circle cx="246.39999999999998" cy="321.20000000000005" r="17" fill="#0B111A" stroke="#334155" stroke-width="2" />
+<ns0:text x="246.39999999999998" y="414.8" text-anchor="middle" fill="#0F172A" font-family="DejaVu Sans" font-size="13" font-weight="bold">OHM·CORE DB-36</ns0:text>
+<ns0:text x="246.39999999999998" y="431.0" text-anchor="middle" fill="#475569" font-family="DejaVu Sans" font-size="11">36-Ch Smart Board</ns0:text>
+<ns0:line x1="160" y1="162.80000000000007" x2="160" y2="124.80000000000007" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="332.79999999999995" y1="162.80000000000007" x2="332.79999999999995" y2="124.80000000000007" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="160" y1="134.80000000000007" x2="332.79999999999995" y2="134.80000000000007" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="198.39999999999998" y="123.80000000000007" width="96" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="246.39999999999998" y="138.80000000000007" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">480 mm</ns0:text>
+<ns0:line x1="160" y1="645.2" x2="96" y2="645.2" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="160" y1="890" x2="96" y2="890" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="106" y1="645.2" x2="106" y2="890" stroke="#F59E0B" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="60" y="757.6" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="106" y="771.6" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">180 CLEAR</ns0:text>
+<ns0:line x1="160" y1="479.6" x2="96" y2="479.6" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="160" y1="638.0" x2="96" y2="638.0" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="106" y1="479.6" x2="106" y2="638.0" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="60" y="548.8" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="106" y="562.8" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">440 mm</ns0:text>
+<ns0:line x1="160" y1="162.80000000000007" x2="96" y2="162.80000000000007" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="160" y1="472.40000000000003" x2="96" y2="472.40000000000003" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="106" y1="162.80000000000007" x2="106" y2="472.40000000000003" stroke="#38BDF8" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="60" y="307.6" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="106" y="321.6" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">860 mm</ns0:text>
+<ns0:line x1="332.79999999999995" y1="162.80000000000007" x2="404.79999999999995" y2="162.80000000000007" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="332.79999999999995" y1="890" x2="404.79999999999995" y2="890" stroke="#10B981" stroke-width="1" stroke-dasharray="3,3" />
+<ns0:line x1="394.79999999999995" y1="162.80000000000007" x2="394.79999999999995" y2="890" stroke="#10B981" stroke-width="1.6" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+<ns0:rect x="348.79999999999995" y="516.4000000000001" width="92" height="20" rx="4" fill="#0F1724" />
+<ns0:text x="394.79999999999995" y="530.4000000000001" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans Mono, monospace" font-size="12.5" font-weight="bold">2020 AFF</ns0:text>
+<ns0:text x="560" y="64" fill="#10B981" font-family="DejaVu Sans" font-size="15.5" font-weight="bold">RIGHT PROFILE (STEPPED DEPTH)</ns0:text>
+<ns0:rect x="860" y="120" width="46" height="770" fill="url(#wallHatch)" stroke="#64748B" stroke-width="1.5" />
+<ns0:line x1="560" y1="890" x2="940" y2="890" stroke="#E2E8F0" stroke-width="3" />
+<ns0:rect x="847.4" y="645.2" width="12.6" height="180.0" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2" />
+<ns0:rect x="791.6" y="645.2" width="55.79999999999999" height="180.0" rx="3" fill="#E7E2D8" stroke="#334155" stroke-width="2" />
+<ns0:line x1="735.6" y1="735.2" x2="791.6" y2="735.2" stroke="#3B82F6" stroke-width="1.5" />
+<ns0:rect x="656.6" y="721.2" width="84" height="26" rx="4" fill="#0B1320" stroke="#3B82F6" stroke-width="1.2" />
+<ns0:text x="698.6" y="739.2" text-anchor="middle" fill="#3B82F6" font-family="DejaVu Sans Mono" font-size="12" font-weight="bold">190 mm</ns0:text>
+<ns0:rect x="847.4" y="479.6" width="12.6" height="158.4" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2" />
+<ns0:rect x="797.0" y="479.6" width="50.4" height="158.4" rx="3" fill="#E7E2D8" stroke="#334155" stroke-width="2" />
+<ns0:line x1="741.0" y1="558.8" x2="797.0" y2="558.8" stroke="#F59E0B" stroke-width="1.5" />
+<ns0:rect x="662.0" y="544.8" width="84" height="26" rx="4" fill="#0B1320" stroke="#F59E0B" stroke-width="1.2" />
+<ns0:text x="704.0" y="562.8" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans Mono" font-size="12" font-weight="bold">175 mm</ns0:text>
+<ns0:rect x="847.4" y="162.80000000000007" width="12.6" height="309.59999999999997" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2" />
+<ns0:rect x="807.8" y="162.80000000000007" width="39.599999999999994" height="309.59999999999997" rx="3" fill="#E7E2D8" stroke="#334155" stroke-width="2" />
+<ns0:line x1="751.8" y1="317.6" x2="807.8" y2="317.6" stroke="#10B981" stroke-width="1.5" />
+<ns0:rect x="672.8" y="303.6" width="84" height="26" rx="4" fill="#0B1320" stroke="#10B981" stroke-width="1.2" />
+<ns0:text x="714.8" y="321.6" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans Mono" font-size="12" font-weight="bold">145 mm</ns0:text>
+<ns0:line x1="332.79999999999995" y1="825.2" x2="780" y2="825.2" stroke="#334155" stroke-width="0.9" stroke-dasharray="4,4" />
+<ns0:line x1="332.79999999999995" y1="645.2" x2="780" y2="645.2" stroke="#334155" stroke-width="0.9" stroke-dasharray="4,4" />
+<ns0:line x1="332.79999999999995" y1="638.0" x2="780" y2="638.0" stroke="#334155" stroke-width="0.9" stroke-dasharray="4,4" />
+<ns0:line x1="332.79999999999995" y1="479.6" x2="780" y2="479.6" stroke="#334155" stroke-width="0.9" stroke-dasharray="4,4" />
+<ns0:line x1="332.79999999999995" y1="472.40000000000003" x2="780" y2="472.40000000000003" stroke="#334155" stroke-width="0.9" stroke-dasharray="4,4" />
+<ns0:line x1="332.79999999999995" y1="162.80000000000007" x2="780" y2="162.80000000000007" stroke="#334155" stroke-width="0.9" stroke-dasharray="4,4" />
+<ns0:text x="1030" y="64" fill="#10B981" font-family="DejaVu Sans" font-size="15.5" font-weight="bold">STEPPED SPINE &amp; RACEWAY CHANNELS</ns0:text>
+<ns0:rect x="1030" y="96" width="830" height="404" rx="8" fill="#0D1626" stroke="#334155" stroke-width="1.5" />
+<ns0:text x="1054" y="130" fill="#38BDF8" font-family="DejaVu Sans" font-size="13.5" font-weight="bold">HORIZONTAL CROSS-SECTION THROUGH REAR MOUNTING SPINE (480 × 38 mm)</ns0:text>
+<ns0:rect x="1056" y="160" width="778" height="88" fill="#1E293B" stroke="#94A3B8" stroke-width="2" />
+<ns0:rect x="1068" y="170" width="240" height="68" fill="#2A1215" stroke="#EF4444" stroke-width="1.5" />
+<ns0:text x="1188" y="198" text-anchor="middle" fill="#EF4444" font-family="DejaVu Sans" font-size="12" font-weight="bold">CH 1: DC POWER</ns0:text>
+<ns0:text x="1188" y="216" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="11">Separate battery / PV ducts; size TBD</ns0:text>
+<ns0:rect x="1324" y="170" width="242" height="68" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5" />
+<ns0:text x="1445" y="198" text-anchor="middle" fill="#F59E0B" font-family="DejaVu Sans" font-size="12" font-weight="bold">CH 2: AC GRID &amp; BACKUP</ns0:text>
+<ns0:text x="1445" y="216" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="11">Grid / backup interlock; size TBD</ns0:text>
+<ns0:rect x="1582" y="170" width="240" height="68" fill="#062822" stroke="#10B981" stroke-width="1.5" />
+<ns0:text x="1702" y="198" text-anchor="middle" fill="#10B981" font-family="DejaVu Sans" font-size="12" font-weight="bold">CH 3: SELV COMMS</ns0:text>
+<ns0:text x="1702" y="216" text-anchor="middle" fill="#94A3B8" font-family="DejaVu Sans" font-size="11">CAN-Bus + RS485 + BMS</ns0:text>
+<ns0:text x="1054" y="296" fill="#10B981" font-family="DejaVu Sans" font-size="13" font-weight="bold">1. Stepped Depth Chamfer:</ns0:text>
+<ns0:text x="1054" y="314" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12">190 mm (Battery) → 175 mm (Inverter) → 145 mm (DB) stepped via continuous 45° anodized flanges.</ns0:text>
+<ns0:text x="1054" y="342" fill="#10B981" font-family="DejaVu Sans" font-size="13" font-weight="bold">2. 20 mm Shadow-Gap Seals:</ns0:text>
+<ns0:text x="1054" y="360" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12">Proposed sealed pass-throughs; ingress performance requires testing of the complete assembly.</ns0:text>
+<ns0:text x="1054" y="388" fill="#10B981" font-family="DejaVu Sans" font-size="13" font-weight="bold">3. Thermal Chimney:</ns0:text>
+<ns0:text x="1054" y="406" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12">20 mm visual gap is provisional; thermal spacing must follow the selected inverter and battery.</ns0:text>
+<ns0:text x="1054" y="434" fill="#10B981" font-family="DejaVu Sans" font-size="13" font-weight="bold">4. Tool-Free Modular Dock:</ns0:text>
+<ns0:text x="1054" y="452" fill="#E2E8F0" font-family="DejaVu Sans" font-size="12">Connectors and service sequence remain to be selected; isolate all energy sources before service.</ns0:text>
+<ns0:rect x="1030" y="520" width="830" height="408" rx="8" fill="#0D1626" stroke="#334155" stroke-width="1.5" />
+<ns0:text x="1054" y="554" fill="#10B981" font-family="DejaVu Sans" font-size="15" font-weight="bold">ILLUSTRATIVE ENERGY MODEL (92% SOC, 15% RESERVE, 92% EFF., 35W IDLE)</ns0:text>
+<ns0:text x="1054" y="600" fill="#E2E8F0" font-family="DejaVu Sans" font-size="13.5" font-weight="bold">Illustrative heavy load (not fixture)</ns0:text>
+<ns0:rect x="1054" y="610" width="109.08" height="28" rx="4" fill="#EF4444" opacity="0.88" />
+<ns0:text x="1173.08" y="629" fill="#EF4444" font-family="DejaVu Sans Mono" font-size="14" font-weight="bold">1.71 hrs</ns0:text>
+<ns0:text x="1054" y="654" fill="#94A3B8" font-family="DejaVu Sans" font-size="12">4.2 kW avg load — Battery depleted in 1.71 hrs</ns0:text>
+<ns0:text x="1054" y="700" fill="#E2E8F0" font-family="DejaVu Sans" font-size="13.5" font-weight="bold">Demo fixture after shedding (2.046 kW)</ns0:text>
+<ns0:rect x="1054" y="710" width="222.62" height="28" rx="4" fill="#F59E0B" opacity="0.88" />
+<ns0:text x="1286.62" y="729" fill="#F59E0B" font-family="DejaVu Sans Mono" font-size="14" font-weight="bold">3.49 hrs</ns0:text>
+<ns0:text x="1054" y="754" fill="#94A3B8" font-family="DejaVu Sans" font-size="12">12 initially closed sheddable circuits open; no solar</ns0:text>
+<ns0:text x="1054" y="800" fill="#E2E8F0" font-family="DejaVu Sans" font-size="13.5" font-weight="bold">Illustrative low load (not fixture)</ns0:text>
+<ns0:rect x="1054" y="810" width="650.0" height="28" rx="4" fill="#10B981" opacity="0.88" />
+<ns0:text x="1714.0" y="829" fill="#10B981" font-family="DejaVu Sans Mono" font-size="14" font-weight="bold">10.19 hrs</ns0:text>
+<ns0:text x="1054" y="854" fill="#94A3B8" font-family="DejaVu Sans" font-size="12">0.68 kW hypothetical load; not a measured runtime</ns0:text>
+</ns0:svg>
