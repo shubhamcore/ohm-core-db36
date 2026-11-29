@@ -34,7 +34,8 @@ test('jury flow: inspect, inject, lock out, shed, calculate, export and download
   for (let i = 1; i <= 5; i++) {
     await page.getByRole('button', { name: `Sheet 0${i}`, exact: true }).click();
     await expect(page.locator('main img').first()).toBeVisible();
-    expect(await page.locator('main img').first().evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBeTruthy();
+    // Layout visibility can precede image decoding on a cold CI browser.
+    await expect.poll(() => page.locator('main img').first().evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBeTruthy();
   }
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Export demo evidence' }).click()]);
   expect(download.suggestedFilename()).toBe('ohm-core-demo-evidence.json');
